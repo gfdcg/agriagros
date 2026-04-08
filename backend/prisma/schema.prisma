@@ -1,0 +1,214 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  id             Int        @id @default(autoincrement())
+  name           String     @unique(map: "Category_name_key")
+  slug           String     @unique(map: "Category_slug_key")
+  parentId       Int?
+  parent         Category?  @relation("CategoryToCategory", fields: [parentId], references: [id], map: "Category_parentId_fkey")
+  children       Category[] @relation("CategoryToCategory")
+  products       Product[]
+
+  @@index([parentId], map: "Category_parentId_fkey")
+  @@map("category")
+}
+
+model Message {
+  id                            Int       @id @default(autoincrement())
+  senderId                      Int
+  receiverId                    Int
+  content                       String
+  readAt                        DateTime?
+  createdAt                     DateTime  @default(now())
+  productId                     Int?
+  product                       Product?  @relation(fields: [productId], references: [id], map: "Message_productId_fkey")
+  receiver                      User      @relation("message_receiverIdTouser", fields: [receiverId], references: [id], map: "Message_receiverId_fkey")
+  sender                        User      @relation("message_senderIdTouser", fields: [senderId], references: [id], map: "Message_senderId_fkey")
+
+  @@index([productId], map: "Message_productId_fkey")
+  @@index([receiverId], map: "Message_receiverId_fkey")
+  @@index([senderId], map: "Message_senderId_fkey")
+  @@map("message")
+}
+
+model Order {
+  id         Int          @id @default(autoincrement())
+  buyerId    Int
+  shopId     Int
+  status     OrderStatus @default(PENDING)
+  totalPrice Float
+  createdAt  DateTime     @default(now())
+  buyer      User         @relation(fields: [buyerId], references: [id], map: "Order_buyerId_fkey")
+  shop       Shop         @relation(fields: [shopId], references: [id], map: "Order_shopId_fkey")
+  items      OrderItem[]
+
+  @@index([buyerId], map: "Order_buyerId_fkey")
+  @@index([shopId], map: "Order_shopId_fkey")
+  @@map("order")
+}
+
+model OrderItem {
+  id              Int     @id @default(autoincrement())
+  orderId         Int
+  productId       Int
+  quantity        Float
+  priceAtPurchase Float
+  order           Order   @relation(fields: [orderId], references: [id], map: "OrderItem_orderId_fkey")
+  product         Product @relation(fields: [productId], references: [id], map: "OrderItem_productId_fkey")
+
+  @@index([orderId], map: "OrderItem_orderId_fkey")
+  @@index([productId], map: "OrderItem_productId_fkey")
+  @@map("orderitem")
+}
+
+
+model Auction {
+  id           Int       @id @default(autoincrement())
+  sellerId     Int
+  productId    Int
+  quantity     Float     @default(1)
+  startPrice   Float?    @default(0)
+  currentPrice Float?    @default(0)
+  startTime    DateTime  @default(now())
+  endTime      DateTime?
+  status       AuctionStatus @default(ACTIVE)
+  acceptedBidId Int?      @unique
+  acceptedBid   Bid?      @relation("AcceptedBid", fields: [acceptedBidId], references: [id])
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  seller       User      @relation(fields: [sellerId], references: [id])
+  product      Product   @relation(fields: [productId], references: [id])
+  bids         Bid[]     @relation("AuctionBids")
+
+  @@index([sellerId])
+  @@index([productId])
+  @@map("auction")
+}
+
+model Bid {
+  id        Int      @id @default(autoincrement())
+  auctionId Int
+  bidderId  Int
+  amount    Float
+  createdAt DateTime @default(now())
+
+  auction   Auction  @relation("AuctionBids", fields: [auctionId], references: [id])
+  bidder    User     @relation(fields: [bidderId], references: [id])
+  acceptedBy Auction? @relation("AcceptedBid")
+
+  @@index([auctionId])
+  @@index([bidderId])
+  @@map("bid")
+}
+
+enum AuctionStatus {
+  ACTIVE
+  CLOSED
+  CANCELLED
+}
+
+// Update User model to include relations
+model User {
+  id             Int       @id @default(autoincrement())
+  email          String    @unique(map: "User_email_key")
+  name           String?
+  phone          String?
+  password       String
+  role           UserRole  @default(BUYER)
+  createdAt      DateTime  @default(now())
+  isVerified     Boolean   @default(false)
+  verificationCode String?
+  receivedMessages Message[] @relation("message_receiverIdTouser")
+  sentMessages     Message[] @relation("message_senderIdTouser")
+  orders         Order[]
+  reviews        Review[]
+  shops          Shop[]
+  auctions       Auction[]
+  bids           Bid[]
+
+  @@map("user")
+}
+
+// Update Product model to include relations
+model Product {
+  id              Int         @id @default(autoincrement())
+  shopId          Int
+  categoryId      Int
+  name            String
+  description     String?
+  pricePerUnit    Float
+  minQuantity     Float
+  unit            String
+  stock           Float
+  images          String      @db.LongText
+  piecesPerCarton Int         @default(1)
+  isActive        Boolean     @default(true)
+  messages        Message[]
+  orderItems      OrderItem[]
+  category        Category    @relation(fields: [categoryId], references: [id], map: "Product_categoryId_fkey")
+  shop            Shop        @relation(fields: [shopId], references: [id], map: "Product_shopId_fkey")
+  reviews         Review[]
+  auctions        Auction[]
+
+  @@index([categoryId], map: "Product_categoryId_fkey")
+  @@index([shopId], map: "Product_shopId_fkey")
+  @@map("product")
+}
+
+
+model Review {
+  id        Int      @id @default(autoincrement())
+  rating    Int
+  comment   String?
+  userId    Int
+  productId Int
+  createdAt DateTime @default(now())
+  product   Product  @relation(fields: [productId], references: [id], map: "Review_productId_fkey")
+  user      User     @relation(fields: [userId], references: [id], map: "Review_userId_fkey")
+
+  @@index([productId], map: "Review_productId_fkey")
+  @@index([userId], map: "Review_userId_fkey")
+  @@map("review")
+}
+
+model Shop {
+  id          Int       @id @default(autoincrement())
+  ownerId     Int
+  name        String
+  description String?
+  logoUrl     String?
+  whatsappNumber String?
+  isVerified  Boolean   @default(false)
+  orders      Order[]
+  products    Product[]
+  owner       User      @relation(fields: [ownerId], references: [id], map: "Shop_ownerId_fkey")
+
+  @@index([ownerId], map: "Shop_ownerId_fkey")
+  @@map("shop")
+}
+
+enum OrderStatus {
+  PENDING
+  VALIDATED
+  SHIPPED
+  COMPLETED
+  CANCELLED
+
+  @@map("order_status")
+}
+
+enum UserRole {
+  ADMIN
+  SELLER
+  BUYER
+
+  @@map("user_role")
+}
