@@ -376,7 +376,7 @@ export default function ProductManagement() {
                         </p>
 
                         {message && (
-                            <div className={`mb-4 px-3 py-2 rounded-xl text-2xs font-medium ${message.includes('success') || message.includes('بنجاح')
+                            <div className={`mb-4 px-3 py-2 rounded-xl text-2xs font-medium ${message.includes('succès') || message.includes('success')
                                 ? 'bg-emerald-50 text-emerald-700'
                                 : 'bg-rose-50 text-rose-700'
                                 }`}>
@@ -653,7 +653,7 @@ export default function ProductManagement() {
                                                         <div className="font-semibold text-slate-900">Carton</div>
                                                     </div>
                                                     <div>
-                                                        <div className="text-2xs font-bold uppercase text-slate-400 mb-1">أقل كوموند</div>
+                                                        <div className="text-2xs font-bold uppercase text-slate-400 mb-1">Min. commande</div>
                                                         <div className="font-semibold text-slate-900">{product.minQuantity} cartons</div>
                                                     </div>
                                                     <div>

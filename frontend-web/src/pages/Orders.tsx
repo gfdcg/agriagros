@@ -70,11 +70,11 @@ export default function Orders() {
 
     const getStatusInfo = (status: string) => {
         const configs: Record<string, { label: string, color: string, icon: any }> = {
-            PENDING: { label: 'قيد الانتظار', color: 'bg-amber-100 text-amber-700 border-amber-200', icon: Clock },
-            CONFIRMED: { label: 'مؤكد', color: 'bg-blue-100 text-blue-700 border-blue-200', icon: CheckCircle2 },
-            SHIPPED: { label: 'تصيفط', color: 'bg-indigo-100 text-indigo-700 border-indigo-200', icon: Truck },
-            DELIVERED: { label: 'توصل', color: 'bg-emerald-100 text-emerald-700 border-emerald-200', icon: CheckCircle2 },
-            CANCELLED: { label: 'تلاغى', color: 'bg-rose-100 text-rose-700 border-rose-200', icon: XCircle },
+            PENDING: { label: 'En attente', color: 'bg-amber-100 text-amber-700 border-amber-200', icon: Clock },
+            CONFIRMED: { label: 'Confirmé', color: 'bg-blue-100 text-blue-700 border-blue-200', icon: CheckCircle2 },
+            SHIPPED: { label: 'Expédié', color: 'bg-indigo-100 text-indigo-700 border-indigo-200', icon: Truck },
+            DELIVERED: { label: 'Livré', color: 'bg-emerald-100 text-emerald-700 border-emerald-200', icon: CheckCircle2 },
+            CANCELLED: { label: 'Annulé', color: 'bg-rose-100 text-rose-700 border-rose-200', icon: XCircle },
         };
         return configs[status] || { label: status, color: 'bg-slate-100 text-slate-700 border-slate-200', icon: Info };
     };
@@ -99,9 +99,9 @@ export default function Orders() {
                 <div className="flex justify-between items-end mb-12">
                     <div>
                         <h1 className="text-5xl font-black text-slate-900 mb-4 tracking-tight">
-                            {currentUser?.role === 'SELLER' ? 'سجل المبيعات' : 'سجل المشتريات'}
+                            {currentUser?.role === 'SELLER' ? 'Historique des ventes' : 'Historique des achats'}
                         </h1>
-                        <p className="text-xl text-slate-500 font-medium">تتبع وناقش الطلبات ديالك هنا</p>
+                        <p className="text-xl text-slate-500 font-medium">Suivez et gérez vos commandes ici</p>
                     </div>
                     <div className="flex gap-3">
                         <button className="bg-white border border-slate-200 p-4 rounded-2xl text-slate-600 hover:bg-slate-50 transition-all shadow-sm">
@@ -115,9 +115,9 @@ export default function Orders() {
                         <div className="w-24 h-24 rounded-full bg-slate-50 flex items-center justify-center mx-auto mb-8">
                             <Package size={40} className="text-slate-300" />
                         </div>
-                        <h3 className="text-2xl font-black text-slate-900 mb-2">باقي حتا كوموند</h3>
-                        <p className="text-slate-500 font-medium max-w-sm mx-auto mb-10">الكوموندات غيبانو هنا ملي يطلبو الكليان. بدا تزيد المنتوجات ديالك باش يبدا البيع!</p>
-                        <Link to="/profile/products" className="btn-primary px-10 py-4">زيد منتوج جديد</Link>
+                        <h3 className="text-2xl font-black text-slate-900 mb-2">Aucune commande</h3>
+                        <p className="text-slate-500 font-medium max-w-sm mx-auto mb-10">Les commandes apparaîtront ici dès que les clients passeront commande. Commencez par ajouter vos produits !</p>
+                        <Link to="/profile/products" className="btn-primary px-10 py-4">Ajouter un produit</Link>
                     </div>
                 ) : (
                     <div className="grid grid-cols-1 gap-8">
@@ -135,12 +135,12 @@ export default function Orders() {
                                         <div className="flex flex-wrap items-center justify-between gap-6 mb-8 pb-6 border-b border-slate-50">
                                             <div className="flex items-center gap-6">
                                                 <div className="bg-slate-900 text-white p-4 rounded-2xl shadow-lg shadow-slate-900/20">
-                                                    <span className="text-[10px] block font-black uppercase tracking-widest opacity-60 mb-1">الرقم</span>
+                                                    <span className="text-[10px] block font-black uppercase tracking-widest opacity-60 mb-1">N°</span>
                                                     <span className="text-xl font-mono font-bold">#{order.id}</span>
                                                 </div>
                                                 <div className="hidden sm:block w-px h-10 bg-slate-100"></div>
                                                 <div>
-                                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">التاريخ</span>
+                                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">Date</span>
                                                     <div className="flex items-center gap-2 font-bold text-slate-900">
                                                         <Calendar size={16} className="text-slate-400" />
                                                         {new Date(order.createdAt).toLocaleDateString()}
@@ -148,7 +148,7 @@ export default function Orders() {
                                                 </div>
                                                 <div className="hidden sm:block w-px h-10 bg-slate-100"></div>
                                                 <div>
-                                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">الوضعية</span>
+                                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">Statut</span>
                                                     <div className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-black border ${status.color}`}>
                                                         <StatusIcon size={14} />
                                                         {status.label}
@@ -158,7 +158,7 @@ export default function Orders() {
 
                                             <div className="flex items-center gap-3">
                                                 <div className="text-right">
-                                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">المجموع</span>
+                                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">Total</span>
                                                     <span className="text-2xl font-black text-emerald-600">{(order.totalPrice ?? 0).toFixed(2)} <span className="text-sm">DH</span></span>
                                                 </div>
                                             </div>
@@ -195,19 +195,19 @@ export default function Orders() {
                                                         }}
                                                         className="flex-1 bg-slate-100 text-slate-600 py-3 rounded-xl text-xs font-bold hover:bg-slate-200 transition-colors"
                                                     >
-                                                        معلومات الزبون
+                                                        Infos client
                                                     </button>
                                                 ) : (
                                                     <Link
                                                         to={`/chat?userId=${order.shop.id}`}
                                                         className="flex-1 bg-slate-100 text-slate-600 py-3 rounded-xl text-xs font-bold hover:bg-slate-200 transition-colors text-center"
                                                     >
-                                                        تواصل مع البائع
+                                                        Contacter le vendeur
                                                     </Link>
                                                 )}
                                                 {!isSellerView && order.shop.whatsappNumber && (
                                                     <a
-                                                        href={`https://wa.me/${order.shop.whatsappNumber.replace(/\D/g, '').replace(/^0/, '212')}?text=${encodeURIComponent(`السلام عليكم، بخصوص طلبي #${order.id}.\nالمجموع: ${order.totalPrice.toFixed(2)} DH.\nبغيت نعرف فين وصل الطلب.`)}`}
+                                                        href={`https://wa.me/${order.shop.whatsappNumber.replace(/\D/g, '').replace(/^0/, '212')}?text=${encodeURIComponent(`Bonjour, concernant ma commande #${order.id}.\nTotal: ${order.totalPrice.toFixed(2)} DH.\nJe voudrais savoir où en est ma commande.`)}`}
                                                         target="_blank"
                                                         rel="noopener noreferrer"
                                                         className="p-3 bg-emerald-50 text-emerald-600 rounded-xl hover:bg-emerald-100 transition-colors"
@@ -220,17 +220,17 @@ export default function Orders() {
 
                                             {isSellerView && (
                                                 <div className="flex items-center gap-4 bg-white border border-slate-200 p-2 rounded-2xl shadow-sm">
-                                                    <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 px-3">تغيير الحالة:</span>
+                                                    <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 px-3">Statut :</span>
                                                     <select
                                                         className="bg-transparent font-bold text-slate-900 outline-none pr-8 cursor-pointer border-none focus:ring-0"
                                                         value={order.status}
                                                         onChange={(e) => updateStatus(order.id, e.target.value)}
                                                     >
-                                                        <option value="PENDING">قيد الانتظار</option>
-                                                        <option value="CONFIRMED">تأكيد الطلب</option>
-                                                        <option value="SHIPPED">تم الشحن</option>
-                                                        <option value="DELIVERED">تم التوصيل</option>
-                                                        <option value="CANCELLED">إلغاء الطلب</option>
+                                                        <option value="PENDING">En attente</option>
+                                                        <option value="CONFIRMED">Confirmé</option>
+                                                        <option value="SHIPPED">Expédié</option>
+                                                        <option value="DELIVERED">Livré</option>
+                                                        <option value="CANCELLED">Annulé</option>
                                                     </select>
                                                 </div>
                                             )}
@@ -252,14 +252,14 @@ export default function Orders() {
                                 <ChevronRight size={32} className="rotate-90 sm:rotate-0" />
                             </button>
                             <UserIcon size={48} className="text-emerald-400 mb-6" />
-                            <h2 className="text-3xl font-black mb-2">معلومات الكليان</h2>
-                            <p className="text-white/60 font-medium">للطلب رقم #{selectedOrder.id}</p>
+                            <h2 className="text-3xl font-black mb-2">Infos client</h2>
+                            <p className="text-white/60 font-medium">Pour la commande #{selectedOrder.id}</p>
                         </div>
-                        <div className="p-10 space-y-8 text-right">
+                        <div className="p-10 space-y-8 text-left">
                             <div className="flex items-center justify-between gap-4 p-6 bg-slate-50 rounded-3xl border border-slate-100">
                                 <div className="text-left flex-1">
-                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">السمية</span>
-                                    <p className="text-lg font-black text-slate-900">{selectedOrder.buyer.name || 'ما مسجلش السمية'}</p>
+                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">Nom</span>
+                                    <p className="text-lg font-black text-slate-900">{selectedOrder.buyer.name || 'Nom non renseigné'}</p>
                                 </div>
                                 <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-slate-400 shadow-sm">
                                     <UserIcon size={24} />
@@ -268,7 +268,7 @@ export default function Orders() {
 
                             <div className="flex items-center justify-between gap-4 p-6 bg-slate-50 rounded-3xl border border-slate-100">
                                 <div className="text-left flex-1">
-                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">الإيميل</span>
+                                    <span className="text-[10px] block font-black uppercase tracking-widest text-slate-400 mb-1">Email</span>
                                     <p className="text-lg font-bold text-slate-900">{selectedOrder.buyer.email}</p>
                                 </div>
                                 <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-slate-400 shadow-sm">

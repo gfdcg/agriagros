@@ -161,7 +161,7 @@ const AuctionDetails = () => {
                                     {auction.status === 'ACTIVE' ? 'Active' : 'Terminée'}
                                 </span>
                                 {auction.endTime && (
-                                    <span className="text-gray-500 text-sm">يسالي في {new Date(auction.endTime).toLocaleDateString()}</span>
+                                    <span className="text-gray-500 text-sm">Se termine le {new Date(auction.endTime).toLocaleDateString()}</span>
                                 )}
                                 <span className="bg-emerald-50 text-emerald-700 border border-emerald-100 px-3 py-1 rounded-full text-sm font-bold flex items-center gap-1.5 shadow-sm">
                                     📦 {auction.quantity} cartons
@@ -268,7 +268,7 @@ const AuctionDetails = () => {
                                 auction.bids.map((bid: any) => (
                                     <div key={bid.id} className={`flex justify-between items-center p-3 bg-white rounded-lg shadow-sm border ${auction.acceptedBidId === bid.id ? 'border-blue-500 border-2' : 'border-transparent'}`}>
                                         <div>
-                                            <p className="font-medium text-gray-900">{bid.bidder.email} {auction.acceptedBidId === bid.id && <span className="ml-2 bg-blue-100 text-blue-700 text-[10px] px-2 py-0.5 rounded-full uppercase font-black tracking-widest">رابح</span>}</p>
+                                            <p className="font-medium text-gray-900">{bid.bidder.email} {auction.acceptedBidId === bid.id && <span className="ml-2 bg-blue-100 text-blue-700 text-[10px] px-2 py-0.5 rounded-full uppercase font-black tracking-widest">Gagnant</span>}</p>
                                             <p className="text-xs text-gray-500">{new Date(bid.createdAt).toLocaleString()}</p>
                                         </div>
                                         <div className="flex items-center gap-4">

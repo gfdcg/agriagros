@@ -1,5 +1,6 @@
 import { Outlet } from 'react-router-dom';
 import Navbar from './Navbar';
+import AiAssistant from './AiAssistant';
 import type { ReactNode } from 'react';
 
 interface LayoutProps {
@@ -13,6 +14,7 @@ export default function Layout({ children }: LayoutProps) {
             <main className="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
                 {children || <Outlet />}
             </main>
+            <AiAssistant />
         </div>
     );
 }

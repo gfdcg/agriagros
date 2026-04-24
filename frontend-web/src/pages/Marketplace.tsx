@@ -276,10 +276,10 @@ export default function Marketplace() {
                             <div className="w-24 h-24 bg-slate-100 rounded-full flex items-center justify-center mb-6 shadow-inner">
                                 <Search className="w-10 h-10 text-slate-300" />
                             </div>
-                            <h3 className="text-2xl font-black text-slate-800 mb-2">لا توجد منتجات</h3>
-                            <p className="text-slate-500 font-medium mb-8 max-w-sm">لم نتمكن من العثور على أي منتج يطابق بحثك والفلاتر الحالية.</p>
+                            <h3 className="text-2xl font-black text-slate-800 mb-2">Aucun produit</h3>
+                            <p className="text-slate-500 font-medium mb-8 max-w-sm">Nous n'avons trouvé aucun produit correspondant à votre recherche et vos filtres.</p>
                             <button onClick={clearFilters} className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-emerald-500/30 transition-all flex items-center gap-2">
-                                مسح الفلتر <ArrowRight size={18} />
+                                Effacer les filtres <ArrowRight size={18} />
                             </button>
                         </div>
                     ) : (
@@ -303,7 +303,7 @@ export default function Marketplace() {
                                                 {/* Dynamic Price Badge */}
                                                 <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl border border-white/50 shadow-lg flex flex-col items-center">
                                                     <span className="text-lg font-black text-slate-900 leading-none">{product.pricePerUnit}</span>
-                                                    <span className="text-[9px] font-black text-emerald-600 uppercase">درهم/كرطونة</span>
+                                                    <span className="text-[9px] font-black text-emerald-600 uppercase">DH/carton</span>
                                                 </div>
 
                                                 {/* Stock Status Badge */}

@@ -1,6 +1,10 @@
-﻿node_modules/
+node_modules/
 dist/
 .env
 *.log
 build/
 .DS_Store
+backend/uploads/
+agri_agent/__pycache__/
+agri_agent/models/*.pth
+.vscode/

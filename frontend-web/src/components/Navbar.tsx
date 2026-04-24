@@ -32,6 +32,7 @@ export default function Navbar() {
                         <div className="hidden lg:flex items-center gap-2">
                             <Link to="/" className={isActive('/')}>Marché</Link>
                             <Link to="/auctions" className={isActive('/auctions')}>Enchères</Link>
+                            <Link to="/ai-assistant" className={isActive('/ai-assistant')}>Assistant IA</Link>
                             {user?.role !== 'SELLER' && (
                                 <Link to="/shops" className={isActive('/shops')}>Boutiques</Link>
                             )}

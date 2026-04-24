@@ -73,7 +73,7 @@ const CreateAuctionModal: React.FC<CreateAuctionModalProps> = ({ onClose, onCrea
                 <div className="p-6 border-b border-gray-100 flex justify-between items-center bg-gray-50">
                     <h2 className="text-xl font-bold text-gray-800 flex items-center gap-2">
                         <Gavel className="text-green-600" />
-                        دير مزاد جديد
+                        Créer une nouvelle enchère
                     </h2>
                     <button onClick={onClose} className="text-gray-400 hover:text-gray-600 transition-colors">
                         <X size={24} />
@@ -88,43 +88,43 @@ const CreateAuctionModal: React.FC<CreateAuctionModalProps> = ({ onClose, onCrea
                     )}
 
                     <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">المنتج</label>
+                        <label className="block text-sm font-medium text-gray-700 mb-1">Produit</label>
                         <select
                             value={selectedProduct}
                             onChange={(e) => setSelectedProduct(e.target.value)}
                             className="w-full rounded-lg border-gray-300 border p-2.5 focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all"
                             required
                         >
-                            <option value="">ختار المنتج</option>
+                            <option value="">Choisir le produit</option>
                             {products.map((p) => (
                                 <option key={p.id} value={p.id}>{p.name}</option>
                             ))}
                         </select>
-                        <p className="text-xs text-gray-500 mt-1">المنتجات ديالك بوحدهم اللي تقدر تدير ليهم المزاد.</p>
+                        <p className="text-xs text-gray-500 mt-1">Seuls vos produits peuvent être mis aux enchères.</p>
                     </div>
 
                     {selectedProduct && (() => {
                         const selectedProductDetails = products.find(p => p.id.toString() === selectedProduct);
                         return selectedProductDetails ? (
                             <div>
-                                <label className="block text-sm font-medium text-gray-700 mb-1">الكمية (كارطونات)</label>
+                                <label className="block text-sm font-medium text-gray-700 mb-1">Quantité (cartons)</label>
                                 <input
                                     type="number"
                                     value={quantity}
                                     onChange={(e) => setQuantity(e.target.value)}
                                     className="w-full rounded-lg border-gray-300 border p-2.5 focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all"
-                                    placeholder={`بين ${(selectedProductDetails as any).minQuantity || 1} و ${(selectedProductDetails as any).stock || 1}`}
+                                    placeholder={`Entre ${(selectedProductDetails as any).minQuantity || 1} et ${(selectedProductDetails as any).stock || 1}`}
                                     min={(selectedProductDetails as any).minQuantity || 1}
                                     max={(selectedProductDetails as any).stock || 1}
                                     required
                                 />
-                                <p className="text-xs text-gray-500 mt-1">خاص الكمية تكون بين الكرطونات اللي كاينين واللي ممكن يتباعو.</p>
+                                <p className="text-xs text-gray-500 mt-1">La quantité doit être comprise entre le stock disponible et le minimum de vente.</p>
                             </div>
                         ) : null;
                     })()}
 
                     <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">ثمن البدية للكارطونات كاملين (درهم) <span className="text-gray-400 font-normal">(اختياري)</span></label>
+                        <label className="block text-sm font-medium text-gray-700 mb-1">Prix de départ pour tous les cartons (MAD) <span className="text-gray-400 font-normal">(optionnel)</span></label>
                         <input
                             type="number"
                             value={startPrice}
@@ -136,19 +136,19 @@ const CreateAuctionModal: React.FC<CreateAuctionModalProps> = ({ onClose, onCrea
                     </div>
 
                     <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">المدة <span className="text-gray-400 font-normal">(اختياري)</span></label>
+                        <label className="block text-sm font-medium text-gray-700 mb-1">Durée <span className="text-gray-400 font-normal">(optionnel)</span></label>
                         <select
                             value={duration}
                             onChange={(e) => setDuration(e.target.value)}
                             className="w-full rounded-lg border-gray-300 border p-2.5 focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all"
                         >
-                            <option value="none">بلا حد (سد يدوي)</option>
-                            <option value="1">ساعة 1</option>
-                            <option value="6">6 سوايع</option>
-                            <option value="12">12 ساعة</option>
-                            <option value="24">24 ساعة (يوم 1)</option>
-                            <option value="48">48 ساعة (يومين)</option>
-                            <option value="72">72 ساعة (3 أيام)</option>
+                            <option value="none">Sans limite (clôture manuelle)</option>
+                            <option value="1">1 heure</option>
+                            <option value="6">6 heures</option>
+                            <option value="12">12 heures</option>
+                            <option value="24">24 heures (1 jour)</option>
+                            <option value="48">48 heures (2 jours)</option>
+                            <option value="72">72 heures (3 jours)</option>
                         </select>
                     </div>
 
@@ -158,7 +158,7 @@ const CreateAuctionModal: React.FC<CreateAuctionModalProps> = ({ onClose, onCrea
                             disabled={loading}
                             className="w-full bg-green-600 text-white py-3 rounded-xl font-bold hover:bg-green-700 transition-all shadow-lg shadow-green-600/20 disabled:opacity-50 disabled:cursor-not-allowed"
                         >
-                            {loading ? 'كاري...' : 'نشر المزاد'}
+                            {loading ? 'Création...' : 'Publier l\'enchère'}
                         </button>
                     </div>
                 </form>

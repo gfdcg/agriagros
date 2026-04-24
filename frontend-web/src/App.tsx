@@ -18,6 +18,7 @@ import Shops from './pages/Shops';
 import EmailVerification from './pages/EmailVerification';
 import Auctions from './pages/Auctions';
 import AuctionDetails from './pages/AuctionDetails';
+import AiAssistantPage from './pages/AiAssistantPage';
 
 
 
@@ -45,6 +46,7 @@ function App() {
               <Route path="auctions" element={<Auctions />} />
               <Route path="auctions/:id" element={<AuctionDetails />} />
               <Route path="cart" element={<Cart />} />
+              <Route path="ai-assistant" element={<AiAssistantPage />} />
 
               {/* Seller Protected Routes */}
               <Route path="dashboard" element={<PrivateRoute><Dashboard /></PrivateRoute>} />

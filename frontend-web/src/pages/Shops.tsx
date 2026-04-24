@@ -71,7 +71,7 @@ export default function Shops() {
                                 <div className="min-w-0">
                                     <div className="flex items-center gap-2 mb-1">
                                         <h3 className="font-bold text-slate-900 truncate group-hover:text-emerald-700 transition-colors">
-                                            {shop.name || 'حانوت بلا سمية'}
+                                            {shop.name || 'Boutique sans nom'}
                                         </h3>
                                         {shop.isVerified && (
                                             <div className="w-4 h-4 bg-emerald-500 rounded-full flex items-center justify-center flex-shrink-0" title="Vendeur vérifié">

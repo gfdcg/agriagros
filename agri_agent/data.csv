@@ -1,0 +1,3126 @@
+label,text
+irrigation_gag,J'ai un problème d'eau dans mon champ!
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE?
+irrigation_gag,plantes ne poussent pas bien manque d'eau
+irrigation_gag,عندي مشكل فالماء!
+irrigation_gag,PROBLEME D IRRIGATION!?
+irrigation_gag,installation goutte a goutte?
+irrigation_gag,tuyau percé?
+irrigation_gag,economie d eau!?
+irrigation_gag,BESOIN DE TUYAUX 16MM!
+irrigation_gag,PROGRAMMER ARROSAGE!?
+irrigation_gag,KIT GOUTTE A GOUTTE!?
+irrigation_gag,GOUTTE A GOUTTE!?
+irrigation_gag,tuyau pehd 16mm?
+irrigation_gag,accessoires pour goutte à goutte!?
+irrigation_gag,VANNES POUR TUYAUX!?
+irrigation_gag,CHERCHER DES GOUTTEURS?
+irrigation_gag,BESOIN DE TUYAUX PERCES!?
+irrigation_gag,ARROSAGE LOCALISÉ?
+irrigation_gag,SYSTEME DE MICRO ARROSAGE!
+irrigation_gag,pompe pour petit tuyau!
+irrigation_gag,kit de dérivation!?
+irrigation_gag,RÉPARTITEUR D'EAU!?
+irrigation_gag,distributeur goutte à goutte?
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC!?
+irrigation_aspersion,besoin d un asperseur
+irrigation_aspersion,irrigation par aspersion?
+irrigation_aspersion,PIVOT AGRICOLE
+irrigation_aspersion,CANON A EAU!?
+irrigation_aspersion,SPRINKLER!
+irrigation_aspersion,systeme pivot!
+irrigation_aspersion,ARROSAGE PAR CANON!?
+irrigation_aspersion,pompe pour asperseur
+irrigation_aspersion,TUYAUX POUR ASPERSION!?
+irrigation_aspersion,CANONS D ARROSAGE?
+irrigation_aspersion,sprinkleurs!
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL!
+irrigation_aspersion,cherche asperseurs!?
+irrigation_aspersion,DEVIS POUR ASPERSION!
+irrigation_aspersion,systeme pluie artificielle!?
+irrigation_aspersion,ARROSEURS AUTOMATIQUES
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP!?
+irrigation_aspersion,pivot mobile irrigation!
+irrigation_aspersion,matériel aspersion céréales?
+irrigation_aspersion,ARROSAGE PAR LE HAUT!?
+energie,la pompe ne marche plus?
+energie,problème électricité!?
+energie,besoin de panneaux solaires!?
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE!
+energie,pompa makhdamach!?
+energie,PANNE COURANTE ELECTRIQUE!
+energie,MOTEUR DE PUITS EN PANNE?
+energie,KHASSNI L'ENERGIE SOLAIRE?
+energie,panneau solaire ne charge pas!?
+energie,ONDULEUR EN PANNE!
+energie,BATTERIE DE POMPE VIDE!?
+energie,tension électrique instable!?
+energie,INSTALLATION PHOTOVOLTAIQUE
+energie,photovoltaique pour pompage
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS!?
+energie,onduleur solaire hybride!?
+energie,batterie gel 12v!
+energie,ÉLECTRICITÉ SOLAIRE CHAMP?
+energie,GROUPE ELECTROGENE!?
+energie,installation de panneaux pour pompe?
+energie,j ai 2 hectare et je veux implementer une pompe?
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES?
+energie,quelle pompe pour 2 hectares
+energie,pompe d eau pour champ!
+energie,implementer une pompe agricole?
+energie,J AI BESOIN D UNE POMPE!?
+energie,ACHETER UNE POMPE
+energie,POMPE POUR ARROSER MON CHAMP?
+energie,INSTALLER POMPE EAU!?
+energie,pompe electrique agricole?
+energie,pompe solaire pour mon exploitation!?
+energie,quelle puissance de pompe pour 1 ha?
+energie,besoin d une motopompe!?
+energie,motopompe pour irrigation!?
+energie,POMPE SUBMERSIBLE PUITS!
+energie,je veux une pompe d eau?
+energie,acheter motopompe maroc!?
+energie,J AI BESOIN D UN POPME!
+energie,cherche ponpe!
+energie,popme d'eau
+plantation,JE VEUX PLANTER UN HECTARE DE BLE
+plantation,besoin de semences pour mon champ!?
+plantation,COMMENT PLANTER DU MAIS?
+plantation,projet de culture sur 5 hectares
+plantation,PLANTER DES TOMATES SUR 5000M2?
+plantation,estimer les besoins pour plantation?
+plantation,COMMENCER UN PROJET AGRICOLE!?
+plantation,jachere et plantation!?
+plantation,besoin de graines et engrais
+plantation,combien de plants pour un ha!?
+plantation,planter un hectare de mais
+plantation,SURFACE AGRICOLE ET SEMIS?
+plantation,mon projet de culture!?
+plantation,CULTURE MARAÎCHÈRE!
+plantation,culture de blé tendre!?
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER?
+plantation,estimation plantation projet!?
+plantation,BESOIN DE CONSEIL POUR PLANTER
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE!?
+plantation,je veux planter des tomates sur 2 hectares!?
+plantation,projet de 3 hectares de ble?
+plantation,comment planter 10 hectares de mais!
+plantation,je veux plantee 2 hectare!?
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC?
+plantation,quelle quantité de semences pour 2 ha!?
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES!
+maladie_traitement,les feuilles de mes tomates jaunissent?
+maladie_traitement,besoin d un fongicide pour mon champ?
+maladie_traitement,MES PLANTES SONT MALADES!
+maladie_traitement,PUCERONS SUR MES CULTURES!
+maladie_traitement,traitement contre les insectes!?
+maladie_traitement,COMMENT SOIGNER MES ARBRES!
+maladie_traitement,pesticide pour blé!
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!?
+maladie_traitement,MES TOMATES SONT ATTAQUÉES PAR UNE MALADIE
+maladie_traitement,INSECTES DÉTRUISENT MA RÉCOLTE!?
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE!
+maladie_traitement,FONGICIDE BIO POUR OLIVIER!
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN!
+maladie_traitement,quel traitement pour la jaunisse des feuilles?
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP
+irrigation_gag,problème irrigation goutte à goutte!
+irrigation_gag,plantes ne poussent pas bien manque d'eau!
+irrigation_gag,عندي مشكل فالماء
+irrigation_gag,probleme d irrigation
+irrigation_gag,installation goutte a goutte
+irrigation_gag,TUYAU PERCÉ!
+irrigation_gag,economie d eau!
+irrigation_gag,BESOIN DE TUYAUX 16MM!?
+irrigation_gag,programmer arrosage!?
+irrigation_gag,kit goutte a goutte!
+irrigation_gag,goutte a goutte
+irrigation_gag,tuyau pehd 16mm!
+irrigation_gag,accessoires pour goutte à goutte!?
+irrigation_gag,vannes pour tuyaux!?
+irrigation_gag,chercher des goutteurs?
+irrigation_gag,BESOIN DE TUYAUX PERCES!
+irrigation_gag,ARROSAGE LOCALISÉ!
+irrigation_gag,SYSTEME DE MICRO ARROSAGE?
+irrigation_gag,pompe pour petit tuyau!
+irrigation_gag,KIT DE DÉRIVATION
+irrigation_gag,répartiteur d'eau!
+irrigation_gag,DISTRIBUTEUR GOUTTE À GOUTTE!?
+irrigation_gag,économiseur d'eau maroc!
+irrigation_aspersion,BESOIN D UN ASPERSEUR?
+irrigation_aspersion,irrigation par aspersion!
+irrigation_aspersion,PIVOT AGRICOLE?
+irrigation_aspersion,CANON A EAU!?
+irrigation_aspersion,sprinkler!?
+irrigation_aspersion,SYSTEME PIVOT!
+irrigation_aspersion,ARROSAGE PAR CANON!
+irrigation_aspersion,POMPE POUR ASPERSEUR
+irrigation_aspersion,tuyaux pour aspersion!?
+irrigation_aspersion,canons d arrosage!?
+irrigation_aspersion,SPRINKLEURS!?
+irrigation_aspersion,installation pivot central?
+irrigation_aspersion,CHERCHE ASPERSEURS!?
+irrigation_aspersion,DEVIS POUR ASPERSION!
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE!?
+irrigation_aspersion,ARROSEURS AUTOMATIQUES!?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP
+irrigation_aspersion,pivot mobile irrigation!?
+irrigation_aspersion,matériel aspersion céréales!?
+irrigation_aspersion,arrosage par le haut!?
+energie,la pompe ne marche plus?
+energie,PROBLÈME ÉLECTRICITÉ!
+energie,besoin de panneaux solaires
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE!?
+energie,pompa makhdamach!?
+energie,panne courante electrique!?
+energie,moteur de puits en panne!?
+energie,khassni l'energie solaire!
+energie,PANNEAU SOLAIRE NE CHARGE PAS!?
+energie,ONDULEUR EN PANNE
+energie,batterie de pompe vide!
+energie,tension électrique instable!
+energie,installation photovoltaique!
+energie,PHOTOVOLTAIQUE POUR POMPAGE!
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS
+energie,ONDULEUR SOLAIRE HYBRIDE!?
+energie,BATTERIE GEL 12V?
+energie,électricité solaire champ!?
+energie,GROUPE ELECTROGENE
+energie,INSTALLATION DE PANNEAUX POUR POMPE!?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE!?
+energie,besoin d une pompe pour mes hectares!
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!?
+energie,quelle pompe pour 2 hectares!?
+energie,pompe d eau pour champ!
+energie,implementer une pompe agricole?
+energie,J AI BESOIN D UNE POMPE!?
+energie,ACHETER UNE POMPE?
+energie,POMPE POUR ARROSER MON CHAMP?
+energie,INSTALLER POMPE EAU!?
+energie,pompe electrique agricole!?
+energie,pompe solaire pour mon exploitation!?
+energie,quelle puissance de pompe pour 1 ha!?
+energie,BESOIN D UNE MOTOPOMPE?
+energie,motopompe pour irrigation!
+energie,POMPE SUBMERSIBLE PUITS!?
+energie,je veux une pompe d eau!?
+energie,ACHETER MOTOPOMPE MAROC?
+energie,j ai besoin d un popme!
+energie,CHERCHE PONPE!
+energie,POPME D'EAU!
+plantation,je veux planter un hectare de ble!?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP!?
+plantation,COMMENT PLANTER DU MAIS!
+plantation,projet de culture sur 5 hectares!?
+plantation,PLANTER DES TOMATES SUR 5000M2!?
+plantation,estimer les besoins pour plantation!?
+plantation,COMMENCER UN PROJET AGRICOLE!
+plantation,JACHERE ET PLANTATION!
+plantation,BESOIN DE GRAINES ET ENGRAIS!
+plantation,COMBIEN DE PLANTS POUR UN HA?
+plantation,planter un hectare de mais!?
+plantation,surface agricole et semis!?
+plantation,MON PROJET DE CULTURE!?
+plantation,CULTURE MARAÎCHÈRE!
+plantation,culture de blé tendre?
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER?
+plantation,estimation plantation projet!
+plantation,BESOIN DE CONSEIL POUR PLANTER!
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE?
+plantation,je veux planter des tomates sur 2 hectares?
+plantation,PROJET DE 3 HECTARES DE BLE?
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS!
+plantation,JE VEUX PLANTEE 2 HECTARE!
+plantation,j ai 5 hectare je veux cultiver au maroc!?
+plantation,quelle quantité de semences pour 2 ha!?
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES
+maladie_traitement,les feuilles de mes tomates jaunissent
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP!?
+maladie_traitement,MES PLANTES SONT MALADES?
+maladie_traitement,pucerons sur mes cultures!?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES!?
+maladie_traitement,comment soigner mes arbres?
+maladie_traitement,pesticide pour blé!?
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES
+maladie_traitement,mes tomates sont attaquées par une maladie!?
+maladie_traitement,INSECTES DÉTRUISENT MA RÉCOLTE!
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE
+maladie_traitement,FONGICIDE BIO POUR OLIVIER
+maladie_traitement,produit phytosanitaire besoin!?
+maladie_traitement,quel traitement pour la jaunisse des feuilles?
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP?
+irrigation_gag,problème irrigation goutte à goutte!
+irrigation_gag,plantes ne poussent pas bien manque d'eau
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,probleme d irrigation!?
+irrigation_gag,installation goutte a goutte!
+irrigation_gag,tuyau percé?
+irrigation_gag,economie d eau?
+irrigation_gag,besoin de tuyaux 16mm!?
+irrigation_gag,PROGRAMMER ARROSAGE!?
+irrigation_gag,kit goutte a goutte!?
+irrigation_gag,goutte a goutte?
+irrigation_gag,tuyau pehd 16mm!?
+irrigation_gag,ACCESSOIRES POUR GOUTTE À GOUTTE?
+irrigation_gag,vannes pour tuyaux?
+irrigation_gag,CHERCHER DES GOUTTEURS?
+irrigation_gag,besoin de tuyaux perces!
+irrigation_gag,arrosage localisé!
+irrigation_gag,SYSTEME DE MICRO ARROSAGE?
+irrigation_gag,pompe pour petit tuyau!?
+irrigation_gag,KIT DE DÉRIVATION!?
+irrigation_gag,répartiteur d'eau?
+irrigation_gag,distributeur goutte à goutte?
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC!
+irrigation_aspersion,BESOIN D UN ASPERSEUR
+irrigation_aspersion,IRRIGATION PAR ASPERSION!?
+irrigation_aspersion,pivot agricole!?
+irrigation_aspersion,CANON A EAU!?
+irrigation_aspersion,SPRINKLER!
+irrigation_aspersion,systeme pivot?
+irrigation_aspersion,ARROSAGE PAR CANON!
+irrigation_aspersion,pompe pour asperseur!
+irrigation_aspersion,tuyaux pour aspersion?
+irrigation_aspersion,CANONS D ARROSAGE!?
+irrigation_aspersion,sprinkleurs!?
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL?
+irrigation_aspersion,CHERCHE ASPERSEURS!?
+irrigation_aspersion,DEVIS POUR ASPERSION!?
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE
+irrigation_aspersion,ARROSEURS AUTOMATIQUES!
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP
+irrigation_aspersion,pivot mobile irrigation!
+irrigation_aspersion,matériel aspersion céréales?
+irrigation_aspersion,arrosage par le haut?
+energie,LA POMPE NE MARCHE PLUS!?
+energie,PROBLÈME ÉLECTRICITÉ!?
+energie,BESOIN DE PANNEAUX SOLAIRES!
+energie,tous les générateurs sont en panne!?
+energie,pompa makhdamach!?
+energie,PANNE COURANTE ELECTRIQUE!?
+energie,moteur de puits en panne?
+energie,khassni l'energie solaire!
+energie,PANNEAU SOLAIRE NE CHARGE PAS!?
+energie,onduleur en panne
+energie,batterie de pompe vide!
+energie,TENSION ÉLECTRIQUE INSTABLE?
+energie,installation photovoltaique!?
+energie,photovoltaique pour pompage!?
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS!?
+energie,onduleur solaire hybride
+energie,batterie gel 12v!
+energie,électricité solaire champ!?
+energie,groupe electrogene!?
+energie,INSTALLATION DE PANNEAUX POUR POMPE!?
+energie,j ai 2 hectare et je veux implementer une pompe!
+energie,BESOIN D UNE POMPE POUR MES HECTARES!
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!?
+energie,QUELLE POMPE POUR 2 HECTARES?
+energie,pompe d eau pour champ!?
+energie,IMPLEMENTER UNE POMPE AGRICOLE
+energie,J AI BESOIN D UNE POMPE?
+energie,acheter une pompe
+energie,pompe pour arroser mon champ!?
+energie,INSTALLER POMPE EAU!?
+energie,pompe electrique agricole
+energie,pompe solaire pour mon exploitation!?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA!?
+energie,besoin d une motopompe!?
+energie,MOTOPOMPE POUR IRRIGATION!?
+energie,pompe submersible puits
+energie,je veux une pompe d eau?
+energie,acheter motopompe maroc!
+energie,j ai besoin d un popme!?
+energie,cherche ponpe!
+energie,POPME D'EAU!?
+plantation,JE VEUX PLANTER UN HECTARE DE BLE!?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP!
+plantation,comment planter du mais!?
+plantation,PROJET DE CULTURE SUR 5 HECTARES!?
+plantation,planter des tomates sur 5000m2!
+plantation,ESTIMER LES BESOINS POUR PLANTATION!?
+plantation,commencer un projet agricole!
+plantation,JACHERE ET PLANTATION!
+plantation,besoin de graines et engrais!?
+plantation,combien de plants pour un ha!?
+plantation,planter un hectare de mais!
+plantation,surface agricole et semis
+plantation,MON PROJET DE CULTURE!?
+plantation,CULTURE MARAÎCHÈRE!?
+plantation,culture de blé tendre?
+plantation,j ai 1 hectare et je veux planter!?
+plantation,estimation plantation projet!?
+plantation,besoin de conseil pour planter!?
+plantation,j ai 2 hectare et je veux plantee de tomate
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES!?
+plantation,projet de 3 hectares de ble!
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS
+plantation,je veux plantee 2 hectare!?
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC?
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA!
+maladie_traitement,j'ai une maladie sur mes plantes!?
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT
+maladie_traitement,besoin d un fongicide pour mon champ
+maladie_traitement,MES PLANTES SONT MALADES
+maladie_traitement,pucerons sur mes cultures!
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES!
+maladie_traitement,COMMENT SOIGNER MES ARBRES!?
+maladie_traitement,pesticide pour blé!?
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!
+maladie_traitement,mes tomates sont attaquées par une maladie!?
+maladie_traitement,insectes détruisent ma récolte!
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE!
+maladie_traitement,fongicide bio pour olivier!
+maladie_traitement,produit phytosanitaire besoin
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES!?
+irrigation_gag,J'ai un problème d'eau dans mon champ!?
+irrigation_gag,problème irrigation goutte à goutte!?
+irrigation_gag,plantes ne poussent pas bien manque d'eau!?
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,PROBLEME D IRRIGATION!?
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE
+irrigation_gag,TUYAU PERCÉ!
+irrigation_gag,ECONOMIE D EAU
+irrigation_gag,BESOIN DE TUYAUX 16MM?
+irrigation_gag,programmer arrosage!
+irrigation_gag,KIT GOUTTE A GOUTTE?
+irrigation_gag,goutte a goutte!?
+irrigation_gag,TUYAU PEHD 16MM!?
+irrigation_gag,ACCESSOIRES POUR GOUTTE À GOUTTE?
+irrigation_gag,vannes pour tuyaux?
+irrigation_gag,CHERCHER DES GOUTTEURS!?
+irrigation_gag,BESOIN DE TUYAUX PERCES!
+irrigation_gag,arrosage localisé
+irrigation_gag,SYSTEME DE MICRO ARROSAGE!
+irrigation_gag,pompe pour petit tuyau
+irrigation_gag,kit de dérivation?
+irrigation_gag,RÉPARTITEUR D'EAU?
+irrigation_gag,distributeur goutte à goutte!
+irrigation_gag,économiseur d'eau maroc?
+irrigation_aspersion,BESOIN D UN ASPERSEUR!
+irrigation_aspersion,irrigation par aspersion?
+irrigation_aspersion,pivot agricole!?
+irrigation_aspersion,canon a eau?
+irrigation_aspersion,SPRINKLER?
+irrigation_aspersion,SYSTEME PIVOT!?
+irrigation_aspersion,ARROSAGE PAR CANON?
+irrigation_aspersion,POMPE POUR ASPERSEUR!
+irrigation_aspersion,TUYAUX POUR ASPERSION?
+irrigation_aspersion,canons d arrosage!?
+irrigation_aspersion,sprinkleurs
+irrigation_aspersion,installation pivot central!?
+irrigation_aspersion,CHERCHE ASPERSEURS
+irrigation_aspersion,devis pour aspersion?
+irrigation_aspersion,systeme pluie artificielle!
+irrigation_aspersion,ARROSEURS AUTOMATIQUES?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP!?
+irrigation_aspersion,pivot mobile irrigation?
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES?
+irrigation_aspersion,arrosage par le haut!?
+energie,la pompe ne marche plus!?
+energie,PROBLÈME ÉLECTRICITÉ!?
+energie,besoin de panneaux solaires!
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE!
+energie,pompa makhdamach!?
+energie,PANNE COURANTE ELECTRIQUE?
+energie,MOTEUR DE PUITS EN PANNE?
+energie,khassni l'energie solaire?
+energie,panneau solaire ne charge pas!
+energie,ONDULEUR EN PANNE!?
+energie,batterie de pompe vide!?
+energie,tension électrique instable
+energie,installation photovoltaique?
+energie,PHOTOVOLTAIQUE POUR POMPAGE!?
+energie,panneaux solaires monocristallins!?
+energie,ONDULEUR SOLAIRE HYBRIDE!
+energie,BATTERIE GEL 12V!
+energie,ÉLECTRICITÉ SOLAIRE CHAMP
+energie,GROUPE ELECTROGENE!?
+energie,installation de panneaux pour pompe!?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE!?
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,je veux installer une pompe sur mon champ de 5 hectares!?
+energie,quelle pompe pour 2 hectares!?
+energie,pompe d eau pour champ!?
+energie,implementer une pompe agricole
+energie,j ai besoin d une pompe!?
+energie,acheter une pompe!?
+energie,POMPE POUR ARROSER MON CHAMP?
+energie,INSTALLER POMPE EAU!
+energie,pompe electrique agricole
+energie,POMPE SOLAIRE POUR MON EXPLOITATION!?
+energie,quelle puissance de pompe pour 1 ha!?
+energie,BESOIN D UNE MOTOPOMPE!
+energie,MOTOPOMPE POUR IRRIGATION!
+energie,pompe submersible puits!?
+energie,je veux une pompe d eau!?
+energie,ACHETER MOTOPOMPE MAROC!
+energie,J AI BESOIN D UN POPME!
+energie,CHERCHE PONPE?
+energie,popme d'eau?
+plantation,je veux planter un hectare de ble!?
+plantation,besoin de semences pour mon champ!?
+plantation,comment planter du mais!
+plantation,PROJET DE CULTURE SUR 5 HECTARES!
+plantation,planter des tomates sur 5000m2!?
+plantation,estimer les besoins pour plantation
+plantation,commencer un projet agricole!
+plantation,JACHERE ET PLANTATION!?
+plantation,besoin de graines et engrais!?
+plantation,combien de plants pour un ha
+plantation,planter un hectare de mais?
+plantation,surface agricole et semis!
+plantation,MON PROJET DE CULTURE!?
+plantation,culture maraîchère!
+plantation,CULTURE DE BLÉ TENDRE!?
+plantation,j ai 1 hectare et je veux planter?
+plantation,ESTIMATION PLANTATION PROJET!
+plantation,BESOIN DE CONSEIL POUR PLANTER!?
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES!?
+plantation,PROJET DE 3 HECTARES DE BLE!
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS?
+plantation,JE VEUX PLANTEE 2 HECTARE!
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC?
+plantation,quelle quantité de semences pour 2 ha?
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES?
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP
+maladie_traitement,mes plantes sont malades!?
+maladie_traitement,PUCERONS SUR MES CULTURES?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES?
+maladie_traitement,comment soigner mes arbres
+maladie_traitement,PESTICIDE POUR BLÉ!?
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!?
+maladie_traitement,mes tomates sont attaquées par une maladie!?
+maladie_traitement,insectes détruisent ma récolte?
+maladie_traitement,carence en fer traitement rapide!
+maladie_traitement,fongicide bio pour olivier?
+maladie_traitement,produit phytosanitaire besoin
+maladie_traitement,quel traitement pour la jaunisse des feuilles!
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP?
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE!
+irrigation_gag,PLANTES NE POUSSENT PAS BIEN MANQUE D'EAU!?
+irrigation_gag,عندي مشكل فالماء?
+irrigation_gag,probleme d irrigation!?
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE?
+irrigation_gag,tuyau percé!?
+irrigation_gag,economie d eau!?
+irrigation_gag,BESOIN DE TUYAUX 16MM!?
+irrigation_gag,PROGRAMMER ARROSAGE
+irrigation_gag,kit goutte a goutte!
+irrigation_gag,goutte a goutte?
+irrigation_gag,tuyau pehd 16mm!?
+irrigation_gag,ACCESSOIRES POUR GOUTTE À GOUTTE!?
+irrigation_gag,vannes pour tuyaux
+irrigation_gag,chercher des goutteurs!?
+irrigation_gag,BESOIN DE TUYAUX PERCES!?
+irrigation_gag,ARROSAGE LOCALISÉ!?
+irrigation_gag,systeme de micro arrosage!
+irrigation_gag,pompe pour petit tuyau!?
+irrigation_gag,KIT DE DÉRIVATION?
+irrigation_gag,RÉPARTITEUR D'EAU!?
+irrigation_gag,DISTRIBUTEUR GOUTTE À GOUTTE?
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC?
+irrigation_aspersion,BESOIN D UN ASPERSEUR
+irrigation_aspersion,IRRIGATION PAR ASPERSION
+irrigation_aspersion,pivot agricole?
+irrigation_aspersion,CANON A EAU!?
+irrigation_aspersion,SPRINKLER!?
+irrigation_aspersion,systeme pivot!
+irrigation_aspersion,ARROSAGE PAR CANON!?
+irrigation_aspersion,POMPE POUR ASPERSEUR?
+irrigation_aspersion,tuyaux pour aspersion?
+irrigation_aspersion,canons d arrosage!?
+irrigation_aspersion,sprinkleurs?
+irrigation_aspersion,installation pivot central?
+irrigation_aspersion,CHERCHE ASPERSEURS!?
+irrigation_aspersion,DEVIS POUR ASPERSION!?
+irrigation_aspersion,systeme pluie artificielle!?
+irrigation_aspersion,ARROSEURS AUTOMATIQUES!
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP!?
+irrigation_aspersion,PIVOT MOBILE IRRIGATION?
+irrigation_aspersion,matériel aspersion céréales?
+irrigation_aspersion,arrosage par le haut
+energie,la pompe ne marche plus?
+energie,problème électricité!?
+energie,besoin de panneaux solaires
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE!?
+energie,pompa makhdamach!?
+energie,panne courante electrique!?
+energie,MOTEUR DE PUITS EN PANNE!
+energie,khassni l'energie solaire!?
+energie,PANNEAU SOLAIRE NE CHARGE PAS?
+energie,ONDULEUR EN PANNE
+energie,BATTERIE DE POMPE VIDE!?
+energie,tension électrique instable
+energie,installation photovoltaique?
+energie,photovoltaique pour pompage!
+energie,panneaux solaires monocristallins?
+energie,ONDULEUR SOLAIRE HYBRIDE!?
+energie,batterie gel 12v!
+energie,électricité solaire champ!?
+energie,groupe electrogene?
+energie,installation de panneaux pour pompe!
+energie,j ai 2 hectare et je veux implementer une pompe!
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!?
+energie,QUELLE POMPE POUR 2 HECTARES!
+energie,pompe d eau pour champ!
+energie,IMPLEMENTER UNE POMPE AGRICOLE!
+energie,J AI BESOIN D UNE POMPE!?
+energie,acheter une pompe!?
+energie,pompe pour arroser mon champ!
+energie,installer pompe eau!?
+energie,POMPE ELECTRIQUE AGRICOLE
+energie,POMPE SOLAIRE POUR MON EXPLOITATION!?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA!
+energie,besoin d une motopompe!
+energie,MOTOPOMPE POUR IRRIGATION!?
+energie,POMPE SUBMERSIBLE PUITS!?
+energie,JE VEUX UNE POMPE D EAU!?
+energie,acheter motopompe maroc!?
+energie,J AI BESOIN D UN POPME!?
+energie,CHERCHE PONPE!?
+energie,POPME D'EAU
+plantation,JE VEUX PLANTER UN HECTARE DE BLE!
+plantation,BESOIN DE SEMENCES POUR MON CHAMP?
+plantation,COMMENT PLANTER DU MAIS!?
+plantation,PROJET DE CULTURE SUR 5 HECTARES?
+plantation,PLANTER DES TOMATES SUR 5000M2
+plantation,ESTIMER LES BESOINS POUR PLANTATION!?
+plantation,COMMENCER UN PROJET AGRICOLE!
+plantation,JACHERE ET PLANTATION!?
+plantation,BESOIN DE GRAINES ET ENGRAIS?
+plantation,COMBIEN DE PLANTS POUR UN HA?
+plantation,planter un hectare de mais!
+plantation,SURFACE AGRICOLE ET SEMIS?
+plantation,mon projet de culture!?
+plantation,culture maraîchère
+plantation,culture de blé tendre?
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER!
+plantation,ESTIMATION PLANTATION PROJET
+plantation,BESOIN DE CONSEIL POUR PLANTER!?
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE!
+plantation,je veux planter des tomates sur 2 hectares!?
+plantation,projet de 3 hectares de ble!?
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS
+plantation,je veux plantee 2 hectare!
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC!
+plantation,quelle quantité de semences pour 2 ha!?
+maladie_traitement,j'ai une maladie sur mes plantes
+maladie_traitement,les feuilles de mes tomates jaunissent!?
+maladie_traitement,besoin d un fongicide pour mon champ!?
+maladie_traitement,mes plantes sont malades!
+maladie_traitement,pucerons sur mes cultures!?
+maladie_traitement,traitement contre les insectes?
+maladie_traitement,COMMENT SOIGNER MES ARBRES!
+maladie_traitement,pesticide pour blé!?
+maladie_traitement,taches noires sur les feuilles?
+maladie_traitement,mes tomates sont attaquées par une maladie!?
+maladie_traitement,insectes détruisent ma récolte?
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE!?
+maladie_traitement,fongicide bio pour olivier!
+maladie_traitement,produit phytosanitaire besoin
+maladie_traitement,quel traitement pour la jaunisse des feuilles!
+irrigation_gag,J'ai un problème d'eau dans mon champ!
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE?
+irrigation_gag,plantes ne poussent pas bien manque d'eau!?
+irrigation_gag,عندي مشكل فالماء?
+irrigation_gag,PROBLEME D IRRIGATION?
+irrigation_gag,installation goutte a goutte!
+irrigation_gag,TUYAU PERCÉ!?
+irrigation_gag,ECONOMIE D EAU!?
+irrigation_gag,besoin de tuyaux 16mm!?
+irrigation_gag,programmer arrosage!?
+irrigation_gag,KIT GOUTTE A GOUTTE!?
+irrigation_gag,GOUTTE A GOUTTE!
+irrigation_gag,tuyau pehd 16mm!?
+irrigation_gag,accessoires pour goutte à goutte?
+irrigation_gag,VANNES POUR TUYAUX!?
+irrigation_gag,CHERCHER DES GOUTTEURS!
+irrigation_gag,BESOIN DE TUYAUX PERCES!?
+irrigation_gag,arrosage localisé!
+irrigation_gag,SYSTEME DE MICRO ARROSAGE!
+irrigation_gag,POMPE POUR PETIT TUYAU!?
+irrigation_gag,KIT DE DÉRIVATION!?
+irrigation_gag,RÉPARTITEUR D'EAU!?
+irrigation_gag,distributeur goutte à goutte!
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC!?
+irrigation_aspersion,besoin d un asperseur
+irrigation_aspersion,IRRIGATION PAR ASPERSION!
+irrigation_aspersion,PIVOT AGRICOLE!
+irrigation_aspersion,CANON A EAU!?
+irrigation_aspersion,SPRINKLER!
+irrigation_aspersion,systeme pivot?
+irrigation_aspersion,ARROSAGE PAR CANON!?
+irrigation_aspersion,POMPE POUR ASPERSEUR?
+irrigation_aspersion,TUYAUX POUR ASPERSION!?
+irrigation_aspersion,canons d arrosage?
+irrigation_aspersion,SPRINKLEURS?
+irrigation_aspersion,installation pivot central!?
+irrigation_aspersion,cherche asperseurs!?
+irrigation_aspersion,DEVIS POUR ASPERSION!
+irrigation_aspersion,systeme pluie artificielle!
+irrigation_aspersion,arroseurs automatiques!
+irrigation_aspersion,pistolet d arrosage champ?
+irrigation_aspersion,PIVOT MOBILE IRRIGATION!
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES?
+irrigation_aspersion,arrosage par le haut
+energie,la pompe ne marche plus!
+energie,PROBLÈME ÉLECTRICITÉ?
+energie,besoin de panneaux solaires!?
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE?
+energie,pompa makhdamach
+energie,panne courante electrique?
+energie,moteur de puits en panne!?
+energie,KHASSNI L'ENERGIE SOLAIRE?
+energie,panneau solaire ne charge pas
+energie,onduleur en panne?
+energie,batterie de pompe vide!?
+energie,tension électrique instable!
+energie,installation photovoltaique!
+energie,PHOTOVOLTAIQUE POUR POMPAGE!
+energie,panneaux solaires monocristallins!?
+energie,ONDULEUR SOLAIRE HYBRIDE
+energie,BATTERIE GEL 12V
+energie,ÉLECTRICITÉ SOLAIRE CHAMP!
+energie,groupe electrogene!?
+energie,INSTALLATION DE PANNEAUX POUR POMPE?
+energie,j ai 2 hectare et je veux implementer une pompe!
+energie,BESOIN D UNE POMPE POUR MES HECTARES
+energie,je veux installer une pompe sur mon champ de 5 hectares!?
+energie,QUELLE POMPE POUR 2 HECTARES?
+energie,POMPE D EAU POUR CHAMP!?
+energie,implementer une pompe agricole
+energie,j ai besoin d une pompe
+energie,ACHETER UNE POMPE!?
+energie,POMPE POUR ARROSER MON CHAMP!
+energie,INSTALLER POMPE EAU!?
+energie,pompe electrique agricole!?
+energie,POMPE SOLAIRE POUR MON EXPLOITATION?
+energie,quelle puissance de pompe pour 1 ha?
+energie,BESOIN D UNE MOTOPOMPE?
+energie,MOTOPOMPE POUR IRRIGATION?
+energie,POMPE SUBMERSIBLE PUITS?
+energie,je veux une pompe d eau!
+energie,ACHETER MOTOPOMPE MAROC!?
+energie,J AI BESOIN D UN POPME
+energie,cherche ponpe!
+energie,POPME D'EAU!?
+plantation,JE VEUX PLANTER UN HECTARE DE BLE
+plantation,besoin de semences pour mon champ?
+plantation,comment planter du mais!?
+plantation,PROJET DE CULTURE SUR 5 HECTARES!?
+plantation,planter des tomates sur 5000m2!?
+plantation,estimer les besoins pour plantation!
+plantation,COMMENCER UN PROJET AGRICOLE!?
+plantation,jachere et plantation?
+plantation,BESOIN DE GRAINES ET ENGRAIS?
+plantation,COMBIEN DE PLANTS POUR UN HA!?
+plantation,planter un hectare de mais!?
+plantation,surface agricole et semis
+plantation,MON PROJET DE CULTURE!?
+plantation,CULTURE MARAÎCHÈRE
+plantation,CULTURE DE BLÉ TENDRE!?
+plantation,j ai 1 hectare et je veux planter!
+plantation,estimation plantation projet
+plantation,BESOIN DE CONSEIL POUR PLANTER?
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE!?
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES!?
+plantation,PROJET DE 3 HECTARES DE BLE!?
+plantation,comment planter 10 hectares de mais?
+plantation,je veux plantee 2 hectare
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA!?
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES?
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP?
+maladie_traitement,mes plantes sont malades?
+maladie_traitement,PUCERONS SUR MES CULTURES!?
+maladie_traitement,traitement contre les insectes!
+maladie_traitement,comment soigner mes arbres
+maladie_traitement,pesticide pour blé!?
+maladie_traitement,taches noires sur les feuilles
+maladie_traitement,MES TOMATES SONT ATTAQUÉES PAR UNE MALADIE
+maladie_traitement,insectes détruisent ma récolte!
+maladie_traitement,carence en fer traitement rapide!?
+maladie_traitement,FONGICIDE BIO POUR OLIVIER!
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN!?
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES!
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP?
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE
+irrigation_gag,plantes ne poussent pas bien manque d'eau!?
+irrigation_gag,عندي مشكل فالماء
+irrigation_gag,probleme d irrigation?
+irrigation_gag,installation goutte a goutte!?
+irrigation_gag,TUYAU PERCÉ!
+irrigation_gag,ECONOMIE D EAU?
+irrigation_gag,BESOIN DE TUYAUX 16MM!
+irrigation_gag,PROGRAMMER ARROSAGE?
+irrigation_gag,kit goutte a goutte?
+irrigation_gag,GOUTTE A GOUTTE
+irrigation_gag,tuyau pehd 16mm
+irrigation_gag,ACCESSOIRES POUR GOUTTE À GOUTTE?
+irrigation_gag,VANNES POUR TUYAUX?
+irrigation_gag,chercher des goutteurs!
+irrigation_gag,besoin de tuyaux perces!
+irrigation_gag,arrosage localisé
+irrigation_gag,systeme de micro arrosage?
+irrigation_gag,POMPE POUR PETIT TUYAU!?
+irrigation_gag,KIT DE DÉRIVATION!
+irrigation_gag,RÉPARTITEUR D'EAU!?
+irrigation_gag,distributeur goutte à goutte!
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC!
+irrigation_aspersion,besoin d un asperseur!
+irrigation_aspersion,IRRIGATION PAR ASPERSION!
+irrigation_aspersion,PIVOT AGRICOLE?
+irrigation_aspersion,CANON A EAU!
+irrigation_aspersion,SPRINKLER?
+irrigation_aspersion,systeme pivot!
+irrigation_aspersion,arrosage par canon?
+irrigation_aspersion,pompe pour asperseur!?
+irrigation_aspersion,TUYAUX POUR ASPERSION!
+irrigation_aspersion,CANONS D ARROSAGE
+irrigation_aspersion,sprinkleurs?
+irrigation_aspersion,installation pivot central!?
+irrigation_aspersion,CHERCHE ASPERSEURS
+irrigation_aspersion,DEVIS POUR ASPERSION
+irrigation_aspersion,systeme pluie artificielle!
+irrigation_aspersion,ARROSEURS AUTOMATIQUES!?
+irrigation_aspersion,pistolet d arrosage champ!?
+irrigation_aspersion,pivot mobile irrigation!
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES!
+irrigation_aspersion,ARROSAGE PAR LE HAUT!?
+energie,LA POMPE NE MARCHE PLUS!?
+energie,problème électricité!
+energie,besoin de panneaux solaires
+energie,tous les générateurs sont en panne!
+energie,POMPA MAKHDAMACH!
+energie,panne courante electrique
+energie,moteur de puits en panne!
+energie,khassni l'energie solaire!
+energie,PANNEAU SOLAIRE NE CHARGE PAS
+energie,ONDULEUR EN PANNE!
+energie,batterie de pompe vide!?
+energie,TENSION ÉLECTRIQUE INSTABLE!
+energie,INSTALLATION PHOTOVOLTAIQUE!?
+energie,PHOTOVOLTAIQUE POUR POMPAGE
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS
+energie,onduleur solaire hybride?
+energie,BATTERIE GEL 12V!?
+energie,électricité solaire champ?
+energie,GROUPE ELECTROGENE?
+energie,INSTALLATION DE PANNEAUX POUR POMPE?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE!?
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!?
+energie,QUELLE POMPE POUR 2 HECTARES!?
+energie,pompe d eau pour champ!
+energie,IMPLEMENTER UNE POMPE AGRICOLE?
+energie,j ai besoin d une pompe!?
+energie,ACHETER UNE POMPE!
+energie,POMPE POUR ARROSER MON CHAMP!
+energie,installer pompe eau?
+energie,POMPE ELECTRIQUE AGRICOLE!
+energie,pompe solaire pour mon exploitation!
+energie,quelle puissance de pompe pour 1 ha?
+energie,BESOIN D UNE MOTOPOMPE!?
+energie,MOTOPOMPE POUR IRRIGATION
+energie,POMPE SUBMERSIBLE PUITS!
+energie,JE VEUX UNE POMPE D EAU
+energie,ACHETER MOTOPOMPE MAROC!?
+energie,j ai besoin d un popme!
+energie,cherche ponpe!?
+energie,popme d'eau?
+plantation,je veux planter un hectare de ble
+plantation,BESOIN DE SEMENCES POUR MON CHAMP!?
+plantation,comment planter du mais!?
+plantation,projet de culture sur 5 hectares?
+plantation,planter des tomates sur 5000m2?
+plantation,ESTIMER LES BESOINS POUR PLANTATION?
+plantation,COMMENCER UN PROJET AGRICOLE!
+plantation,JACHERE ET PLANTATION!
+plantation,besoin de graines et engrais!
+plantation,combien de plants pour un ha!
+plantation,PLANTER UN HECTARE DE MAIS?
+plantation,SURFACE AGRICOLE ET SEMIS?
+plantation,MON PROJET DE CULTURE!
+plantation,CULTURE MARAÎCHÈRE?
+plantation,culture de blé tendre!?
+plantation,j ai 1 hectare et je veux planter!?
+plantation,ESTIMATION PLANTATION PROJET
+plantation,besoin de conseil pour planter?
+plantation,j ai 2 hectare et je veux plantee de tomate!
+plantation,je veux planter des tomates sur 2 hectares!?
+plantation,PROJET DE 3 HECTARES DE BLE?
+plantation,comment planter 10 hectares de mais
+plantation,JE VEUX PLANTEE 2 HECTARE
+plantation,j ai 5 hectare je veux cultiver au maroc?
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA!?
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES!?
+maladie_traitement,les feuilles de mes tomates jaunissent!
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP!
+maladie_traitement,MES PLANTES SONT MALADES!?
+maladie_traitement,PUCERONS SUR MES CULTURES!?
+maladie_traitement,traitement contre les insectes!
+maladie_traitement,comment soigner mes arbres!
+maladie_traitement,pesticide pour blé
+maladie_traitement,taches noires sur les feuilles?
+maladie_traitement,MES TOMATES SONT ATTAQUÉES PAR UNE MALADIE?
+maladie_traitement,insectes détruisent ma récolte?
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE!
+maladie_traitement,fongicide bio pour olivier?
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN?
+maladie_traitement,quel traitement pour la jaunisse des feuilles?
+irrigation_gag,J'ai un problème d'eau dans mon champ!?
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE!
+irrigation_gag,PLANTES NE POUSSENT PAS BIEN MANQUE D'EAU!
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,probleme d irrigation?
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE!?
+irrigation_gag,TUYAU PERCÉ?
+irrigation_gag,ECONOMIE D EAU!?
+irrigation_gag,BESOIN DE TUYAUX 16MM!
+irrigation_gag,programmer arrosage!
+irrigation_gag,kit goutte a goutte!
+irrigation_gag,goutte a goutte!
+irrigation_gag,tuyau pehd 16mm!?
+irrigation_gag,accessoires pour goutte à goutte!?
+irrigation_gag,vannes pour tuyaux!
+irrigation_gag,CHERCHER DES GOUTTEURS
+irrigation_gag,besoin de tuyaux perces
+irrigation_gag,ARROSAGE LOCALISÉ!?
+irrigation_gag,SYSTEME DE MICRO ARROSAGE!?
+irrigation_gag,pompe pour petit tuyau
+irrigation_gag,kit de dérivation!?
+irrigation_gag,RÉPARTITEUR D'EAU!?
+irrigation_gag,distributeur goutte à goutte?
+irrigation_gag,économiseur d'eau maroc
+irrigation_aspersion,besoin d un asperseur?
+irrigation_aspersion,irrigation par aspersion!?
+irrigation_aspersion,pivot agricole!?
+irrigation_aspersion,canon a eau!?
+irrigation_aspersion,SPRINKLER!
+irrigation_aspersion,systeme pivot!?
+irrigation_aspersion,ARROSAGE PAR CANON!?
+irrigation_aspersion,pompe pour asperseur?
+irrigation_aspersion,TUYAUX POUR ASPERSION!
+irrigation_aspersion,CANONS D ARROSAGE
+irrigation_aspersion,SPRINKLEURS
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL?
+irrigation_aspersion,CHERCHE ASPERSEURS!?
+irrigation_aspersion,DEVIS POUR ASPERSION!
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE!?
+irrigation_aspersion,ARROSEURS AUTOMATIQUES!?
+irrigation_aspersion,pistolet d arrosage champ!?
+irrigation_aspersion,pivot mobile irrigation!?
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES!
+irrigation_aspersion,arrosage par le haut?
+energie,LA POMPE NE MARCHE PLUS!?
+energie,problème électricité!?
+energie,besoin de panneaux solaires
+energie,tous les générateurs sont en panne?
+energie,POMPA MAKHDAMACH!
+energie,panne courante electrique!?
+energie,MOTEUR DE PUITS EN PANNE?
+energie,khassni l'energie solaire?
+energie,panneau solaire ne charge pas?
+energie,onduleur en panne?
+energie,batterie de pompe vide?
+energie,tension électrique instable!?
+energie,installation photovoltaique!?
+energie,photovoltaique pour pompage!
+energie,panneaux solaires monocristallins
+energie,onduleur solaire hybride?
+energie,BATTERIE GEL 12V
+energie,électricité solaire champ
+energie,groupe electrogene?
+energie,INSTALLATION DE PANNEAUX POUR POMPE?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE
+energie,besoin d une pompe pour mes hectares!?
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!
+energie,quelle pompe pour 2 hectares!
+energie,POMPE D EAU POUR CHAMP!?
+energie,implementer une pompe agricole?
+energie,J AI BESOIN D UNE POMPE!
+energie,acheter une pompe!
+energie,pompe pour arroser mon champ?
+energie,INSTALLER POMPE EAU!?
+energie,pompe electrique agricole
+energie,POMPE SOLAIRE POUR MON EXPLOITATION!?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA
+energie,BESOIN D UNE MOTOPOMPE!?
+energie,MOTOPOMPE POUR IRRIGATION?
+energie,pompe submersible puits?
+energie,JE VEUX UNE POMPE D EAU?
+energie,acheter motopompe maroc!?
+energie,j ai besoin d un popme!?
+energie,cherche ponpe?
+energie,POPME D'EAU!
+plantation,je veux planter un hectare de ble?
+plantation,besoin de semences pour mon champ!?
+plantation,COMMENT PLANTER DU MAIS!
+plantation,projet de culture sur 5 hectares?
+plantation,PLANTER DES TOMATES SUR 5000M2
+plantation,ESTIMER LES BESOINS POUR PLANTATION?
+plantation,COMMENCER UN PROJET AGRICOLE!?
+plantation,jachere et plantation!?
+plantation,BESOIN DE GRAINES ET ENGRAIS?
+plantation,COMBIEN DE PLANTS POUR UN HA!?
+plantation,PLANTER UN HECTARE DE MAIS!?
+plantation,surface agricole et semis!
+plantation,mon projet de culture?
+plantation,culture maraîchère
+plantation,CULTURE DE BLÉ TENDRE
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER
+plantation,estimation plantation projet!
+plantation,besoin de conseil pour planter!
+plantation,j ai 2 hectare et je veux plantee de tomate!?
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES!?
+plantation,PROJET DE 3 HECTARES DE BLE?
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS!?
+plantation,JE VEUX PLANTEE 2 HECTARE!
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC!?
+plantation,quelle quantité de semences pour 2 ha!
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES!?
+maladie_traitement,les feuilles de mes tomates jaunissent?
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP?
+maladie_traitement,MES PLANTES SONT MALADES!?
+maladie_traitement,PUCERONS SUR MES CULTURES!?
+maladie_traitement,traitement contre les insectes!?
+maladie_traitement,comment soigner mes arbres!
+maladie_traitement,PESTICIDE POUR BLÉ!
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES
+maladie_traitement,mes tomates sont attaquées par une maladie!?
+maladie_traitement,insectes détruisent ma récolte!?
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE!?
+maladie_traitement,FONGICIDE BIO POUR OLIVIER
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN!?
+maladie_traitement,quel traitement pour la jaunisse des feuilles!
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP!
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE?
+irrigation_gag,PLANTES NE POUSSENT PAS BIEN MANQUE D'EAU
+irrigation_gag,عندي مشكل فالماء?
+irrigation_gag,probleme d irrigation
+irrigation_gag,installation goutte a goutte?
+irrigation_gag,TUYAU PERCÉ!
+irrigation_gag,ECONOMIE D EAU!
+irrigation_gag,besoin de tuyaux 16mm!?
+irrigation_gag,programmer arrosage
+irrigation_gag,kit goutte a goutte?
+irrigation_gag,goutte a goutte!?
+irrigation_gag,TUYAU PEHD 16MM!?
+irrigation_gag,accessoires pour goutte à goutte!?
+irrigation_gag,VANNES POUR TUYAUX
+irrigation_gag,CHERCHER DES GOUTTEURS?
+irrigation_gag,BESOIN DE TUYAUX PERCES!
+irrigation_gag,arrosage localisé
+irrigation_gag,systeme de micro arrosage
+irrigation_gag,POMPE POUR PETIT TUYAU!?
+irrigation_gag,kit de dérivation?
+irrigation_gag,RÉPARTITEUR D'EAU
+irrigation_gag,DISTRIBUTEUR GOUTTE À GOUTTE?
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC!?
+irrigation_aspersion,besoin d un asperseur!
+irrigation_aspersion,IRRIGATION PAR ASPERSION!
+irrigation_aspersion,PIVOT AGRICOLE!
+irrigation_aspersion,CANON A EAU?
+irrigation_aspersion,sprinkler!?
+irrigation_aspersion,SYSTEME PIVOT?
+irrigation_aspersion,arrosage par canon!
+irrigation_aspersion,pompe pour asperseur!
+irrigation_aspersion,TUYAUX POUR ASPERSION
+irrigation_aspersion,CANONS D ARROSAGE!?
+irrigation_aspersion,SPRINKLEURS!?
+irrigation_aspersion,installation pivot central!?
+irrigation_aspersion,cherche asperseurs!
+irrigation_aspersion,DEVIS POUR ASPERSION!?
+irrigation_aspersion,systeme pluie artificielle
+irrigation_aspersion,arroseurs automatiques!?
+irrigation_aspersion,pistolet d arrosage champ!?
+irrigation_aspersion,PIVOT MOBILE IRRIGATION?
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES!?
+irrigation_aspersion,ARROSAGE PAR LE HAUT!?
+energie,la pompe ne marche plus!?
+energie,problème électricité!
+energie,besoin de panneaux solaires!?
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE
+energie,POMPA MAKHDAMACH!
+energie,panne courante electrique!?
+energie,MOTEUR DE PUITS EN PANNE!
+energie,KHASSNI L'ENERGIE SOLAIRE!?
+energie,PANNEAU SOLAIRE NE CHARGE PAS!?
+energie,ONDULEUR EN PANNE!?
+energie,batterie de pompe vide!?
+energie,tension électrique instable
+energie,installation photovoltaique!?
+energie,photovoltaique pour pompage?
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS!?
+energie,ONDULEUR SOLAIRE HYBRIDE!?
+energie,BATTERIE GEL 12V!?
+energie,ÉLECTRICITÉ SOLAIRE CHAMP!?
+energie,GROUPE ELECTROGENE
+energie,installation de panneaux pour pompe?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE?
+energie,besoin d une pompe pour mes hectares!?
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!?
+energie,QUELLE POMPE POUR 2 HECTARES!?
+energie,pompe d eau pour champ!
+energie,IMPLEMENTER UNE POMPE AGRICOLE!?
+energie,j ai besoin d une pompe
+energie,ACHETER UNE POMPE
+energie,POMPE POUR ARROSER MON CHAMP?
+energie,INSTALLER POMPE EAU!?
+energie,pompe electrique agricole!?
+energie,pompe solaire pour mon exploitation
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA!?
+energie,besoin d une motopompe?
+energie,motopompe pour irrigation!?
+energie,POMPE SUBMERSIBLE PUITS
+energie,JE VEUX UNE POMPE D EAU!
+energie,acheter motopompe maroc?
+energie,J AI BESOIN D UN POPME?
+energie,CHERCHE PONPE!
+energie,POPME D'EAU
+plantation,je veux planter un hectare de ble!?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP?
+plantation,comment planter du mais?
+plantation,projet de culture sur 5 hectares!?
+plantation,PLANTER DES TOMATES SUR 5000M2!?
+plantation,estimer les besoins pour plantation!?
+plantation,COMMENCER UN PROJET AGRICOLE!
+plantation,jachere et plantation!?
+plantation,BESOIN DE GRAINES ET ENGRAIS
+plantation,combien de plants pour un ha!?
+plantation,PLANTER UN HECTARE DE MAIS!?
+plantation,surface agricole et semis!?
+plantation,MON PROJET DE CULTURE?
+plantation,culture maraîchère!?
+plantation,culture de blé tendre?
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER!?
+plantation,estimation plantation projet?
+plantation,BESOIN DE CONSEIL POUR PLANTER!?
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE!?
+plantation,je veux planter des tomates sur 2 hectares!?
+plantation,PROJET DE 3 HECTARES DE BLE
+plantation,comment planter 10 hectares de mais
+plantation,je veux plantee 2 hectare!
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC!?
+plantation,quelle quantité de semences pour 2 ha!?
+maladie_traitement,j'ai une maladie sur mes plantes?
+maladie_traitement,les feuilles de mes tomates jaunissent!?
+maladie_traitement,besoin d un fongicide pour mon champ!
+maladie_traitement,mes plantes sont malades!?
+maladie_traitement,pucerons sur mes cultures?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES
+maladie_traitement,COMMENT SOIGNER MES ARBRES!?
+maladie_traitement,PESTICIDE POUR BLÉ!?
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!?
+maladie_traitement,mes tomates sont attaquées par une maladie
+maladie_traitement,INSECTES DÉTRUISENT MA RÉCOLTE
+maladie_traitement,carence en fer traitement rapide!
+maladie_traitement,FONGICIDE BIO POUR OLIVIER!?
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN!?
+maladie_traitement,quel traitement pour la jaunisse des feuilles!?
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP!?
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE!
+irrigation_gag,plantes ne poussent pas bien manque d'eau
+irrigation_gag,عندي مشكل فالماء
+irrigation_gag,probleme d irrigation?
+irrigation_gag,installation goutte a goutte
+irrigation_gag,tuyau percé?
+irrigation_gag,ECONOMIE D EAU!?
+irrigation_gag,besoin de tuyaux 16mm!?
+irrigation_gag,PROGRAMMER ARROSAGE?
+irrigation_gag,kit goutte a goutte!
+irrigation_gag,GOUTTE A GOUTTE?
+irrigation_gag,TUYAU PEHD 16MM?
+irrigation_gag,accessoires pour goutte à goutte
+irrigation_gag,VANNES POUR TUYAUX!?
+irrigation_gag,chercher des goutteurs
+irrigation_gag,besoin de tuyaux perces
+irrigation_gag,arrosage localisé!?
+irrigation_gag,SYSTEME DE MICRO ARROSAGE
+irrigation_gag,pompe pour petit tuyau!
+irrigation_gag,kit de dérivation!?
+irrigation_gag,RÉPARTITEUR D'EAU!?
+irrigation_gag,DISTRIBUTEUR GOUTTE À GOUTTE!?
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC!?
+irrigation_aspersion,besoin d un asperseur!?
+irrigation_aspersion,irrigation par aspersion!?
+irrigation_aspersion,PIVOT AGRICOLE!
+irrigation_aspersion,CANON A EAU!?
+irrigation_aspersion,SPRINKLER!
+irrigation_aspersion,systeme pivot!?
+irrigation_aspersion,ARROSAGE PAR CANON!?
+irrigation_aspersion,pompe pour asperseur!
+irrigation_aspersion,tuyaux pour aspersion?
+irrigation_aspersion,CANONS D ARROSAGE!?
+irrigation_aspersion,sprinkleurs!
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL!?
+irrigation_aspersion,cherche asperseurs!
+irrigation_aspersion,DEVIS POUR ASPERSION!
+irrigation_aspersion,systeme pluie artificielle
+irrigation_aspersion,arroseurs automatiques
+irrigation_aspersion,pistolet d arrosage champ?
+irrigation_aspersion,PIVOT MOBILE IRRIGATION!?
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES?
+irrigation_aspersion,ARROSAGE PAR LE HAUT!
+energie,la pompe ne marche plus?
+energie,PROBLÈME ÉLECTRICITÉ?
+energie,besoin de panneaux solaires!
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE
+energie,pompa makhdamach!
+energie,PANNE COURANTE ELECTRIQUE!?
+energie,moteur de puits en panne!?
+energie,KHASSNI L'ENERGIE SOLAIRE!?
+energie,panneau solaire ne charge pas!?
+energie,onduleur en panne!
+energie,BATTERIE DE POMPE VIDE!?
+energie,TENSION ÉLECTRIQUE INSTABLE?
+energie,installation photovoltaique?
+energie,photovoltaique pour pompage
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS
+energie,onduleur solaire hybride?
+energie,BATTERIE GEL 12V!
+energie,électricité solaire champ
+energie,GROUPE ELECTROGENE!?
+energie,installation de panneaux pour pompe?
+energie,j ai 2 hectare et je veux implementer une pompe?
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!
+energie,quelle pompe pour 2 hectares?
+energie,pompe d eau pour champ?
+energie,implementer une pompe agricole!
+energie,j ai besoin d une pompe!?
+energie,ACHETER UNE POMPE
+energie,pompe pour arroser mon champ!
+energie,INSTALLER POMPE EAU!
+energie,POMPE ELECTRIQUE AGRICOLE?
+energie,POMPE SOLAIRE POUR MON EXPLOITATION!
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA
+energie,BESOIN D UNE MOTOPOMPE
+energie,motopompe pour irrigation!
+energie,POMPE SUBMERSIBLE PUITS?
+energie,je veux une pompe d eau!?
+energie,ACHETER MOTOPOMPE MAROC!?
+energie,J AI BESOIN D UN POPME!
+energie,CHERCHE PONPE?
+energie,popme d'eau!?
+plantation,je veux planter un hectare de ble?
+plantation,besoin de semences pour mon champ!?
+plantation,comment planter du mais?
+plantation,PROJET DE CULTURE SUR 5 HECTARES
+plantation,planter des tomates sur 5000m2
+plantation,ESTIMER LES BESOINS POUR PLANTATION!?
+plantation,COMMENCER UN PROJET AGRICOLE!?
+plantation,jachere et plantation!
+plantation,BESOIN DE GRAINES ET ENGRAIS!
+plantation,COMBIEN DE PLANTS POUR UN HA!
+plantation,PLANTER UN HECTARE DE MAIS!?
+plantation,surface agricole et semis
+plantation,mon projet de culture?
+plantation,CULTURE MARAÎCHÈRE?
+plantation,CULTURE DE BLÉ TENDRE!
+plantation,j ai 1 hectare et je veux planter?
+plantation,ESTIMATION PLANTATION PROJET!
+plantation,BESOIN DE CONSEIL POUR PLANTER
+plantation,j ai 2 hectare et je veux plantee de tomate!
+plantation,je veux planter des tomates sur 2 hectares?
+plantation,PROJET DE 3 HECTARES DE BLE!?
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS!?
+plantation,JE VEUX PLANTEE 2 HECTARE?
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC!?
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA!?
+maladie_traitement,j'ai une maladie sur mes plantes!?
+maladie_traitement,les feuilles de mes tomates jaunissent?
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP?
+maladie_traitement,mes plantes sont malades!
+maladie_traitement,PUCERONS SUR MES CULTURES
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES?
+maladie_traitement,comment soigner mes arbres!
+maladie_traitement,pesticide pour blé
+maladie_traitement,taches noires sur les feuilles!?
+maladie_traitement,MES TOMATES SONT ATTAQUÉES PAR UNE MALADIE!?
+maladie_traitement,INSECTES DÉTRUISENT MA RÉCOLTE!
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE
+maladie_traitement,fongicide bio pour olivier!
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES?
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP!
+irrigation_gag,problème irrigation goutte à goutte?
+irrigation_gag,PLANTES NE POUSSENT PAS BIEN MANQUE D'EAU!
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,PROBLEME D IRRIGATION!
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE!?
+irrigation_gag,TUYAU PERCÉ
+irrigation_gag,ECONOMIE D EAU?
+irrigation_gag,besoin de tuyaux 16mm!
+irrigation_gag,programmer arrosage!?
+irrigation_gag,kit goutte a goutte!
+irrigation_gag,goutte a goutte!?
+irrigation_gag,TUYAU PEHD 16MM!?
+irrigation_gag,ACCESSOIRES POUR GOUTTE À GOUTTE?
+irrigation_gag,vannes pour tuyaux?
+irrigation_gag,chercher des goutteurs!
+irrigation_gag,besoin de tuyaux perces!?
+irrigation_gag,ARROSAGE LOCALISÉ?
+irrigation_gag,SYSTEME DE MICRO ARROSAGE!
+irrigation_gag,pompe pour petit tuyau?
+irrigation_gag,KIT DE DÉRIVATION?
+irrigation_gag,répartiteur d'eau!?
+irrigation_gag,distributeur goutte à goutte!?
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC!?
+irrigation_aspersion,BESOIN D UN ASPERSEUR!?
+irrigation_aspersion,irrigation par aspersion?
+irrigation_aspersion,PIVOT AGRICOLE?
+irrigation_aspersion,CANON A EAU
+irrigation_aspersion,sprinkler
+irrigation_aspersion,systeme pivot
+irrigation_aspersion,ARROSAGE PAR CANON
+irrigation_aspersion,pompe pour asperseur!
+irrigation_aspersion,TUYAUX POUR ASPERSION!?
+irrigation_aspersion,CANONS D ARROSAGE!
+irrigation_aspersion,sprinkleurs!
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL!?
+irrigation_aspersion,cherche asperseurs!
+irrigation_aspersion,devis pour aspersion?
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE!
+irrigation_aspersion,arroseurs automatiques!?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP
+irrigation_aspersion,pivot mobile irrigation!
+irrigation_aspersion,matériel aspersion céréales!?
+irrigation_aspersion,ARROSAGE PAR LE HAUT!?
+energie,LA POMPE NE MARCHE PLUS?
+energie,problème électricité!
+energie,BESOIN DE PANNEAUX SOLAIRES!?
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE
+energie,POMPA MAKHDAMACH
+energie,PANNE COURANTE ELECTRIQUE!
+energie,moteur de puits en panne?
+energie,KHASSNI L'ENERGIE SOLAIRE!?
+energie,panneau solaire ne charge pas!?
+energie,ONDULEUR EN PANNE!?
+energie,batterie de pompe vide!
+energie,TENSION ÉLECTRIQUE INSTABLE
+energie,INSTALLATION PHOTOVOLTAIQUE!?
+energie,PHOTOVOLTAIQUE POUR POMPAGE!?
+energie,panneaux solaires monocristallins!?
+energie,ONDULEUR SOLAIRE HYBRIDE!
+energie,BATTERIE GEL 12V!?
+energie,ÉLECTRICITÉ SOLAIRE CHAMP!?
+energie,groupe electrogene!
+energie,INSTALLATION DE PANNEAUX POUR POMPE!?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE
+energie,besoin d une pompe pour mes hectares
+energie,je veux installer une pompe sur mon champ de 5 hectares!
+energie,QUELLE POMPE POUR 2 HECTARES?
+energie,POMPE D EAU POUR CHAMP!
+energie,implementer une pompe agricole!?
+energie,j ai besoin d une pompe!?
+energie,acheter une pompe!?
+energie,pompe pour arroser mon champ!
+energie,installer pompe eau
+energie,POMPE ELECTRIQUE AGRICOLE?
+energie,POMPE SOLAIRE POUR MON EXPLOITATION!
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA!
+energie,besoin d une motopompe!?
+energie,motopompe pour irrigation!?
+energie,POMPE SUBMERSIBLE PUITS!?
+energie,je veux une pompe d eau!?
+energie,acheter motopompe maroc
+energie,J AI BESOIN D UN POPME!?
+energie,CHERCHE PONPE!
+energie,popme d'eau!
+plantation,je veux planter un hectare de ble!?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP?
+plantation,comment planter du mais?
+plantation,PROJET DE CULTURE SUR 5 HECTARES!?
+plantation,planter des tomates sur 5000m2!
+plantation,ESTIMER LES BESOINS POUR PLANTATION!
+plantation,COMMENCER UN PROJET AGRICOLE!?
+plantation,jachere et plantation!?
+plantation,besoin de graines et engrais!?
+plantation,combien de plants pour un ha?
+plantation,PLANTER UN HECTARE DE MAIS?
+plantation,SURFACE AGRICOLE ET SEMIS
+plantation,mon projet de culture!
+plantation,culture maraîchère!?
+plantation,culture de blé tendre!
+plantation,j ai 1 hectare et je veux planter!?
+plantation,ESTIMATION PLANTATION PROJET!?
+plantation,BESOIN DE CONSEIL POUR PLANTER?
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE?
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES!
+plantation,projet de 3 hectares de ble!?
+plantation,comment planter 10 hectares de mais!?
+plantation,JE VEUX PLANTEE 2 HECTARE!?
+plantation,j ai 5 hectare je veux cultiver au maroc!
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA?
+maladie_traitement,j'ai une maladie sur mes plantes?
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT!?
+maladie_traitement,besoin d un fongicide pour mon champ
+maladie_traitement,mes plantes sont malades!?
+maladie_traitement,PUCERONS SUR MES CULTURES!
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES!?
+maladie_traitement,COMMENT SOIGNER MES ARBRES!
+maladie_traitement,pesticide pour blé?
+maladie_traitement,taches noires sur les feuilles
+maladie_traitement,mes tomates sont attaquées par une maladie!
+maladie_traitement,insectes détruisent ma récolte!
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE!
+maladie_traitement,fongicide bio pour olivier
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES?
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP?
+irrigation_gag,problème irrigation goutte à goutte
+irrigation_gag,plantes ne poussent pas bien manque d'eau!?
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,PROBLEME D IRRIGATION
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE?
+irrigation_gag,TUYAU PERCÉ!?
+irrigation_gag,ECONOMIE D EAU!
+irrigation_gag,BESOIN DE TUYAUX 16MM!?
+irrigation_gag,programmer arrosage!?
+irrigation_gag,KIT GOUTTE A GOUTTE!?
+irrigation_gag,GOUTTE A GOUTTE!
+irrigation_gag,TUYAU PEHD 16MM!
+irrigation_gag,accessoires pour goutte à goutte?
+irrigation_gag,VANNES POUR TUYAUX?
+irrigation_gag,CHERCHER DES GOUTTEURS
+irrigation_gag,BESOIN DE TUYAUX PERCES?
+irrigation_gag,ARROSAGE LOCALISÉ!?
+irrigation_gag,SYSTEME DE MICRO ARROSAGE?
+irrigation_gag,POMPE POUR PETIT TUYAU!?
+irrigation_gag,KIT DE DÉRIVATION!
+irrigation_gag,répartiteur d'eau!?
+irrigation_gag,distributeur goutte à goutte
+irrigation_gag,économiseur d'eau maroc
+irrigation_aspersion,BESOIN D UN ASPERSEUR?
+irrigation_aspersion,IRRIGATION PAR ASPERSION!?
+irrigation_aspersion,pivot agricole
+irrigation_aspersion,canon a eau!?
+irrigation_aspersion,SPRINKLER?
+irrigation_aspersion,SYSTEME PIVOT
+irrigation_aspersion,arrosage par canon!?
+irrigation_aspersion,pompe pour asperseur
+irrigation_aspersion,tuyaux pour aspersion!
+irrigation_aspersion,CANONS D ARROSAGE
+irrigation_aspersion,SPRINKLEURS?
+irrigation_aspersion,installation pivot central?
+irrigation_aspersion,cherche asperseurs
+irrigation_aspersion,devis pour aspersion
+irrigation_aspersion,systeme pluie artificielle!?
+irrigation_aspersion,ARROSEURS AUTOMATIQUES!?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP!?
+irrigation_aspersion,PIVOT MOBILE IRRIGATION!
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES!?
+irrigation_aspersion,arrosage par le haut!?
+energie,LA POMPE NE MARCHE PLUS?
+energie,PROBLÈME ÉLECTRICITÉ!?
+energie,BESOIN DE PANNEAUX SOLAIRES?
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE!?
+energie,POMPA MAKHDAMACH!?
+energie,panne courante electrique!?
+energie,MOTEUR DE PUITS EN PANNE?
+energie,KHASSNI L'ENERGIE SOLAIRE!?
+energie,panneau solaire ne charge pas?
+energie,onduleur en panne!
+energie,batterie de pompe vide
+energie,tension électrique instable!?
+energie,installation photovoltaique!?
+energie,photovoltaique pour pompage!?
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS!?
+energie,ONDULEUR SOLAIRE HYBRIDE!?
+energie,batterie gel 12v?
+energie,électricité solaire champ?
+energie,GROUPE ELECTROGENE?
+energie,installation de panneaux pour pompe!?
+energie,j ai 2 hectare et je veux implementer une pompe!
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,je veux installer une pompe sur mon champ de 5 hectares
+energie,QUELLE POMPE POUR 2 HECTARES!?
+energie,pompe d eau pour champ!
+energie,IMPLEMENTER UNE POMPE AGRICOLE!?
+energie,j ai besoin d une pompe?
+energie,ACHETER UNE POMPE!
+energie,POMPE POUR ARROSER MON CHAMP!?
+energie,INSTALLER POMPE EAU
+energie,POMPE ELECTRIQUE AGRICOLE!?
+energie,pompe solaire pour mon exploitation!?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA?
+energie,BESOIN D UNE MOTOPOMPE!?
+energie,MOTOPOMPE POUR IRRIGATION!
+energie,POMPE SUBMERSIBLE PUITS!?
+energie,JE VEUX UNE POMPE D EAU!?
+energie,ACHETER MOTOPOMPE MAROC?
+energie,j ai besoin d un popme!
+energie,CHERCHE PONPE?
+energie,popme d'eau!
+plantation,je veux planter un hectare de ble!?
+plantation,besoin de semences pour mon champ
+plantation,COMMENT PLANTER DU MAIS!
+plantation,PROJET DE CULTURE SUR 5 HECTARES
+plantation,PLANTER DES TOMATES SUR 5000M2
+plantation,estimer les besoins pour plantation!?
+plantation,commencer un projet agricole!?
+plantation,JACHERE ET PLANTATION!
+plantation,besoin de graines et engrais!?
+plantation,combien de plants pour un ha
+plantation,planter un hectare de mais?
+plantation,surface agricole et semis!
+plantation,mon projet de culture
+plantation,CULTURE MARAÎCHÈRE?
+plantation,culture de blé tendre?
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER!?
+plantation,ESTIMATION PLANTATION PROJET?
+plantation,besoin de conseil pour planter!?
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE!
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES?
+plantation,PROJET DE 3 HECTARES DE BLE?
+plantation,comment planter 10 hectares de mais!?
+plantation,je veux plantee 2 hectare!
+plantation,j ai 5 hectare je veux cultiver au maroc!?
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA!?
+maladie_traitement,j'ai une maladie sur mes plantes!?
+maladie_traitement,les feuilles de mes tomates jaunissent
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP!?
+maladie_traitement,MES PLANTES SONT MALADES?
+maladie_traitement,PUCERONS SUR MES CULTURES
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES!?
+maladie_traitement,COMMENT SOIGNER MES ARBRES!
+maladie_traitement,pesticide pour blé!?
+maladie_traitement,taches noires sur les feuilles?
+maladie_traitement,mes tomates sont attaquées par une maladie
+maladie_traitement,INSECTES DÉTRUISENT MA RÉCOLTE!?
+maladie_traitement,carence en fer traitement rapide!
+maladie_traitement,FONGICIDE BIO POUR OLIVIER?
+maladie_traitement,produit phytosanitaire besoin!?
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES!
+irrigation_gag,J'ai un problème d'eau dans mon champ!?
+irrigation_gag,problème irrigation goutte à goutte!
+irrigation_gag,PLANTES NE POUSSENT PAS BIEN MANQUE D'EAU!?
+irrigation_gag,عندي مشكل فالماء?
+irrigation_gag,PROBLEME D IRRIGATION?
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE!
+irrigation_gag,tuyau percé?
+irrigation_gag,economie d eau!?
+irrigation_gag,besoin de tuyaux 16mm!
+irrigation_gag,PROGRAMMER ARROSAGE?
+irrigation_gag,KIT GOUTTE A GOUTTE
+irrigation_gag,goutte a goutte!?
+irrigation_gag,tuyau pehd 16mm!?
+irrigation_gag,accessoires pour goutte à goutte!
+irrigation_gag,vannes pour tuyaux!
+irrigation_gag,chercher des goutteurs!?
+irrigation_gag,BESOIN DE TUYAUX PERCES?
+irrigation_gag,ARROSAGE LOCALISÉ!
+irrigation_gag,SYSTEME DE MICRO ARROSAGE?
+irrigation_gag,pompe pour petit tuyau!?
+irrigation_gag,KIT DE DÉRIVATION!?
+irrigation_gag,répartiteur d'eau?
+irrigation_gag,distributeur goutte à goutte?
+irrigation_gag,économiseur d'eau maroc?
+irrigation_aspersion,BESOIN D UN ASPERSEUR!?
+irrigation_aspersion,irrigation par aspersion?
+irrigation_aspersion,pivot agricole?
+irrigation_aspersion,canon a eau!?
+irrigation_aspersion,sprinkler!
+irrigation_aspersion,systeme pivot?
+irrigation_aspersion,arrosage par canon!?
+irrigation_aspersion,pompe pour asperseur
+irrigation_aspersion,tuyaux pour aspersion!?
+irrigation_aspersion,CANONS D ARROSAGE
+irrigation_aspersion,SPRINKLEURS!
+irrigation_aspersion,installation pivot central!?
+irrigation_aspersion,CHERCHE ASPERSEURS?
+irrigation_aspersion,DEVIS POUR ASPERSION
+irrigation_aspersion,systeme pluie artificielle!
+irrigation_aspersion,arroseurs automatiques!
+irrigation_aspersion,pistolet d arrosage champ!?
+irrigation_aspersion,PIVOT MOBILE IRRIGATION
+irrigation_aspersion,matériel aspersion céréales!?
+irrigation_aspersion,ARROSAGE PAR LE HAUT
+energie,LA POMPE NE MARCHE PLUS?
+energie,PROBLÈME ÉLECTRICITÉ?
+energie,besoin de panneaux solaires!?
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE!?
+energie,POMPA MAKHDAMACH?
+energie,panne courante electrique
+energie,moteur de puits en panne
+energie,khassni l'energie solaire?
+energie,panneau solaire ne charge pas
+energie,onduleur en panne!?
+energie,batterie de pompe vide!
+energie,TENSION ÉLECTRIQUE INSTABLE?
+energie,INSTALLATION PHOTOVOLTAIQUE!
+energie,PHOTOVOLTAIQUE POUR POMPAGE!
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS!?
+energie,onduleur solaire hybride!?
+energie,BATTERIE GEL 12V?
+energie,électricité solaire champ!?
+energie,GROUPE ELECTROGENE!
+energie,INSTALLATION DE PANNEAUX POUR POMPE!?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE!
+energie,besoin d une pompe pour mes hectares
+energie,je veux installer une pompe sur mon champ de 5 hectares!?
+energie,quelle pompe pour 2 hectares!
+energie,POMPE D EAU POUR CHAMP!?
+energie,IMPLEMENTER UNE POMPE AGRICOLE?
+energie,j ai besoin d une pompe!?
+energie,ACHETER UNE POMPE!
+energie,pompe pour arroser mon champ!?
+energie,installer pompe eau?
+energie,POMPE ELECTRIQUE AGRICOLE
+energie,pompe solaire pour mon exploitation!?
+energie,quelle puissance de pompe pour 1 ha!
+energie,BESOIN D UNE MOTOPOMPE!?
+energie,MOTOPOMPE POUR IRRIGATION?
+energie,pompe submersible puits!?
+energie,je veux une pompe d eau!?
+energie,acheter motopompe maroc!?
+energie,J AI BESOIN D UN POPME
+energie,cherche ponpe!?
+energie,popme d'eau!?
+plantation,JE VEUX PLANTER UN HECTARE DE BLE!?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP!?
+plantation,COMMENT PLANTER DU MAIS!
+plantation,PROJET DE CULTURE SUR 5 HECTARES!?
+plantation,PLANTER DES TOMATES SUR 5000M2!?
+plantation,ESTIMER LES BESOINS POUR PLANTATION?
+plantation,commencer un projet agricole!?
+plantation,JACHERE ET PLANTATION!
+plantation,BESOIN DE GRAINES ET ENGRAIS?
+plantation,COMBIEN DE PLANTS POUR UN HA?
+plantation,planter un hectare de mais!?
+plantation,surface agricole et semis!?
+plantation,mon projet de culture?
+plantation,CULTURE MARAÎCHÈRE!?
+plantation,CULTURE DE BLÉ TENDRE
+plantation,j ai 1 hectare et je veux planter?
+plantation,estimation plantation projet!
+plantation,besoin de conseil pour planter!?
+plantation,j ai 2 hectare et je veux plantee de tomate?
+plantation,je veux planter des tomates sur 2 hectares!?
+plantation,PROJET DE 3 HECTARES DE BLE!?
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS
+plantation,je veux plantee 2 hectare!
+plantation,j ai 5 hectare je veux cultiver au maroc?
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA
+maladie_traitement,j'ai une maladie sur mes plantes!
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT?
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP!?
+maladie_traitement,mes plantes sont malades!
+maladie_traitement,pucerons sur mes cultures!
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES
+maladie_traitement,COMMENT SOIGNER MES ARBRES!
+maladie_traitement,pesticide pour blé
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!?
+maladie_traitement,MES TOMATES SONT ATTAQUÉES PAR UNE MALADIE!?
+maladie_traitement,insectes détruisent ma récolte?
+maladie_traitement,carence en fer traitement rapide?
+maladie_traitement,FONGICIDE BIO POUR OLIVIER?
+maladie_traitement,produit phytosanitaire besoin!?
+maladie_traitement,quel traitement pour la jaunisse des feuilles!
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP!
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE!
+irrigation_gag,PLANTES NE POUSSENT PAS BIEN MANQUE D'EAU!
+irrigation_gag,عندي مشكل فالماء?
+irrigation_gag,probleme d irrigation?
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE!
+irrigation_gag,tuyau percé!
+irrigation_gag,ECONOMIE D EAU
+irrigation_gag,besoin de tuyaux 16mm
+irrigation_gag,programmer arrosage?
+irrigation_gag,KIT GOUTTE A GOUTTE!?
+irrigation_gag,GOUTTE A GOUTTE
+irrigation_gag,TUYAU PEHD 16MM?
+irrigation_gag,accessoires pour goutte à goutte?
+irrigation_gag,vannes pour tuyaux!?
+irrigation_gag,CHERCHER DES GOUTTEURS!?
+irrigation_gag,besoin de tuyaux perces?
+irrigation_gag,arrosage localisé!
+irrigation_gag,SYSTEME DE MICRO ARROSAGE?
+irrigation_gag,POMPE POUR PETIT TUYAU
+irrigation_gag,KIT DE DÉRIVATION
+irrigation_gag,RÉPARTITEUR D'EAU!?
+irrigation_gag,distributeur goutte à goutte!?
+irrigation_gag,économiseur d'eau maroc?
+irrigation_aspersion,besoin d un asperseur!
+irrigation_aspersion,IRRIGATION PAR ASPERSION!
+irrigation_aspersion,pivot agricole!?
+irrigation_aspersion,canon a eau!
+irrigation_aspersion,SPRINKLER!?
+irrigation_aspersion,SYSTEME PIVOT
+irrigation_aspersion,arrosage par canon
+irrigation_aspersion,POMPE POUR ASPERSEUR!?
+irrigation_aspersion,tuyaux pour aspersion
+irrigation_aspersion,CANONS D ARROSAGE!
+irrigation_aspersion,sprinkleurs
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL!?
+irrigation_aspersion,cherche asperseurs!?
+irrigation_aspersion,devis pour aspersion?
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE!
+irrigation_aspersion,ARROSEURS AUTOMATIQUES!?
+irrigation_aspersion,pistolet d arrosage champ
+irrigation_aspersion,PIVOT MOBILE IRRIGATION!
+irrigation_aspersion,matériel aspersion céréales!?
+irrigation_aspersion,ARROSAGE PAR LE HAUT!
+energie,la pompe ne marche plus!?
+energie,problème électricité!?
+energie,besoin de panneaux solaires!?
+energie,tous les générateurs sont en panne!?
+energie,POMPA MAKHDAMACH?
+energie,PANNE COURANTE ELECTRIQUE!?
+energie,MOTEUR DE PUITS EN PANNE!?
+energie,KHASSNI L'ENERGIE SOLAIRE!?
+energie,panneau solaire ne charge pas!?
+energie,ONDULEUR EN PANNE!
+energie,batterie de pompe vide?
+energie,TENSION ÉLECTRIQUE INSTABLE!?
+energie,installation photovoltaique!?
+energie,PHOTOVOLTAIQUE POUR POMPAGE!
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS!
+energie,onduleur solaire hybride!
+energie,batterie gel 12v
+energie,ÉLECTRICITÉ SOLAIRE CHAMP!
+energie,groupe electrogene!
+energie,installation de panneaux pour pompe!?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE
+energie,BESOIN D UNE POMPE POUR MES HECTARES!
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES
+energie,quelle pompe pour 2 hectares!?
+energie,pompe d eau pour champ!
+energie,IMPLEMENTER UNE POMPE AGRICOLE?
+energie,j ai besoin d une pompe!?
+energie,ACHETER UNE POMPE!?
+energie,pompe pour arroser mon champ
+energie,installer pompe eau?
+energie,pompe electrique agricole!
+energie,pompe solaire pour mon exploitation!?
+energie,quelle puissance de pompe pour 1 ha!
+energie,besoin d une motopompe!
+energie,motopompe pour irrigation!?
+energie,pompe submersible puits
+energie,JE VEUX UNE POMPE D EAU!?
+energie,acheter motopompe maroc?
+energie,j ai besoin d un popme
+energie,cherche ponpe!?
+energie,POPME D'EAU?
+plantation,je veux planter un hectare de ble!?
+plantation,besoin de semences pour mon champ
+plantation,comment planter du mais!?
+plantation,PROJET DE CULTURE SUR 5 HECTARES!?
+plantation,PLANTER DES TOMATES SUR 5000M2?
+plantation,ESTIMER LES BESOINS POUR PLANTATION!
+plantation,commencer un projet agricole?
+plantation,jachere et plantation!?
+plantation,besoin de graines et engrais!
+plantation,COMBIEN DE PLANTS POUR UN HA!
+plantation,PLANTER UN HECTARE DE MAIS?
+plantation,SURFACE AGRICOLE ET SEMIS!?
+plantation,mon projet de culture
+plantation,CULTURE MARAÎCHÈRE!?
+plantation,CULTURE DE BLÉ TENDRE
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER!?
+plantation,ESTIMATION PLANTATION PROJET!?
+plantation,besoin de conseil pour planter!?
+plantation,j ai 2 hectare et je veux plantee de tomate?
+plantation,je veux planter des tomates sur 2 hectares?
+plantation,PROJET DE 3 HECTARES DE BLE?
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS!?
+plantation,je veux plantee 2 hectare!?
+plantation,j ai 5 hectare je veux cultiver au maroc
+plantation,quelle quantité de semences pour 2 ha?
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES!
+maladie_traitement,les feuilles de mes tomates jaunissent?
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP?
+maladie_traitement,MES PLANTES SONT MALADES!?
+maladie_traitement,PUCERONS SUR MES CULTURES?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES?
+maladie_traitement,COMMENT SOIGNER MES ARBRES?
+maladie_traitement,pesticide pour blé?
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!?
+maladie_traitement,mes tomates sont attaquées par une maladie?
+maladie_traitement,insectes détruisent ma récolte?
+maladie_traitement,carence en fer traitement rapide!?
+maladie_traitement,fongicide bio pour olivier!?
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES
+irrigation_gag,J'ai un problème d'eau dans mon champ?
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE
+irrigation_gag,plantes ne poussent pas bien manque d'eau
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,probleme d irrigation!
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE!?
+irrigation_gag,tuyau percé!
+irrigation_gag,ECONOMIE D EAU?
+irrigation_gag,BESOIN DE TUYAUX 16MM!
+irrigation_gag,PROGRAMMER ARROSAGE
+irrigation_gag,KIT GOUTTE A GOUTTE
+irrigation_gag,GOUTTE A GOUTTE!?
+irrigation_gag,TUYAU PEHD 16MM!
+irrigation_gag,accessoires pour goutte à goutte!
+irrigation_gag,VANNES POUR TUYAUX!?
+irrigation_gag,CHERCHER DES GOUTTEURS!?
+irrigation_gag,BESOIN DE TUYAUX PERCES!
+irrigation_gag,arrosage localisé!?
+irrigation_gag,systeme de micro arrosage
+irrigation_gag,POMPE POUR PETIT TUYAU?
+irrigation_gag,KIT DE DÉRIVATION?
+irrigation_gag,répartiteur d'eau!
+irrigation_gag,DISTRIBUTEUR GOUTTE À GOUTTE!
+irrigation_gag,économiseur d'eau maroc?
+irrigation_aspersion,besoin d un asperseur
+irrigation_aspersion,IRRIGATION PAR ASPERSION!?
+irrigation_aspersion,PIVOT AGRICOLE!
+irrigation_aspersion,canon a eau!?
+irrigation_aspersion,sprinkler?
+irrigation_aspersion,systeme pivot!
+irrigation_aspersion,ARROSAGE PAR CANON!
+irrigation_aspersion,pompe pour asperseur?
+irrigation_aspersion,TUYAUX POUR ASPERSION!?
+irrigation_aspersion,canons d arrosage?
+irrigation_aspersion,SPRINKLEURS!?
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL!?
+irrigation_aspersion,CHERCHE ASPERSEURS
+irrigation_aspersion,devis pour aspersion!?
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE!?
+irrigation_aspersion,ARROSEURS AUTOMATIQUES!?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP?
+irrigation_aspersion,PIVOT MOBILE IRRIGATION
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES!
+irrigation_aspersion,ARROSAGE PAR LE HAUT?
+energie,la pompe ne marche plus?
+energie,problème électricité!
+energie,besoin de panneaux solaires?
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE?
+energie,pompa makhdamach?
+energie,panne courante electrique!
+energie,MOTEUR DE PUITS EN PANNE?
+energie,KHASSNI L'ENERGIE SOLAIRE?
+energie,PANNEAU SOLAIRE NE CHARGE PAS?
+energie,ONDULEUR EN PANNE!?
+energie,BATTERIE DE POMPE VIDE!?
+energie,tension électrique instable!
+energie,installation photovoltaique
+energie,PHOTOVOLTAIQUE POUR POMPAGE!?
+energie,panneaux solaires monocristallins
+energie,ONDULEUR SOLAIRE HYBRIDE!
+energie,batterie gel 12v!
+energie,électricité solaire champ!
+energie,GROUPE ELECTROGENE!
+energie,installation de panneaux pour pompe
+energie,j ai 2 hectare et je veux implementer une pompe?
+energie,besoin d une pompe pour mes hectares!?
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES?
+energie,QUELLE POMPE POUR 2 HECTARES?
+energie,POMPE D EAU POUR CHAMP
+energie,IMPLEMENTER UNE POMPE AGRICOLE?
+energie,j ai besoin d une pompe?
+energie,acheter une pompe
+energie,pompe pour arroser mon champ!
+energie,INSTALLER POMPE EAU!?
+energie,pompe electrique agricole!?
+energie,pompe solaire pour mon exploitation?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA!
+energie,besoin d une motopompe!?
+energie,motopompe pour irrigation?
+energie,POMPE SUBMERSIBLE PUITS!?
+energie,je veux une pompe d eau!?
+energie,acheter motopompe maroc!
+energie,j ai besoin d un popme!?
+energie,cherche ponpe?
+energie,popme d'eau!
+plantation,je veux planter un hectare de ble!?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP!
+plantation,COMMENT PLANTER DU MAIS?
+plantation,PROJET DE CULTURE SUR 5 HECTARES!?
+plantation,PLANTER DES TOMATES SUR 5000M2!?
+plantation,ESTIMER LES BESOINS POUR PLANTATION!
+plantation,commencer un projet agricole?
+plantation,jachere et plantation?
+plantation,BESOIN DE GRAINES ET ENGRAIS!?
+plantation,COMBIEN DE PLANTS POUR UN HA!?
+plantation,planter un hectare de mais
+plantation,surface agricole et semis!?
+plantation,MON PROJET DE CULTURE
+plantation,culture maraîchère!
+plantation,culture de blé tendre!
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER!?
+plantation,ESTIMATION PLANTATION PROJET?
+plantation,BESOIN DE CONSEIL POUR PLANTER?
+plantation,j ai 2 hectare et je veux plantee de tomate!?
+plantation,je veux planter des tomates sur 2 hectares!?
+plantation,projet de 3 hectares de ble
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS!?
+plantation,JE VEUX PLANTEE 2 HECTARE!
+plantation,j ai 5 hectare je veux cultiver au maroc!
+plantation,quelle quantité de semences pour 2 ha
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES!?
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT!?
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP!?
+maladie_traitement,mes plantes sont malades?
+maladie_traitement,pucerons sur mes cultures!?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES!?
+maladie_traitement,COMMENT SOIGNER MES ARBRES!?
+maladie_traitement,pesticide pour blé!?
+maladie_traitement,taches noires sur les feuilles!?
+maladie_traitement,MES TOMATES SONT ATTAQUÉES PAR UNE MALADIE!?
+maladie_traitement,insectes détruisent ma récolte!?
+maladie_traitement,carence en fer traitement rapide?
+maladie_traitement,fongicide bio pour olivier?
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN!?
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES?
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP!?
+irrigation_gag,problème irrigation goutte à goutte?
+irrigation_gag,PLANTES NE POUSSENT PAS BIEN MANQUE D'EAU
+irrigation_gag,عندي مشكل فالماء?
+irrigation_gag,probleme d irrigation!?
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE!?
+irrigation_gag,TUYAU PERCÉ!?
+irrigation_gag,ECONOMIE D EAU
+irrigation_gag,BESOIN DE TUYAUX 16MM!
+irrigation_gag,PROGRAMMER ARROSAGE!?
+irrigation_gag,kit goutte a goutte!
+irrigation_gag,goutte a goutte!
+irrigation_gag,tuyau pehd 16mm!?
+irrigation_gag,accessoires pour goutte à goutte
+irrigation_gag,VANNES POUR TUYAUX?
+irrigation_gag,chercher des goutteurs!?
+irrigation_gag,BESOIN DE TUYAUX PERCES?
+irrigation_gag,ARROSAGE LOCALISÉ!
+irrigation_gag,systeme de micro arrosage!?
+irrigation_gag,POMPE POUR PETIT TUYAU!
+irrigation_gag,KIT DE DÉRIVATION!
+irrigation_gag,RÉPARTITEUR D'EAU!?
+irrigation_gag,DISTRIBUTEUR GOUTTE À GOUTTE?
+irrigation_gag,économiseur d'eau maroc!?
+irrigation_aspersion,BESOIN D UN ASPERSEUR?
+irrigation_aspersion,IRRIGATION PAR ASPERSION?
+irrigation_aspersion,pivot agricole?
+irrigation_aspersion,CANON A EAU!
+irrigation_aspersion,SPRINKLER!
+irrigation_aspersion,systeme pivot?
+irrigation_aspersion,arrosage par canon!?
+irrigation_aspersion,pompe pour asperseur!
+irrigation_aspersion,TUYAUX POUR ASPERSION?
+irrigation_aspersion,CANONS D ARROSAGE!?
+irrigation_aspersion,sprinkleurs!
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL
+irrigation_aspersion,cherche asperseurs!?
+irrigation_aspersion,DEVIS POUR ASPERSION!?
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE!?
+irrigation_aspersion,arroseurs automatiques?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP!
+irrigation_aspersion,pivot mobile irrigation!?
+irrigation_aspersion,matériel aspersion céréales?
+irrigation_aspersion,arrosage par le haut!?
+energie,LA POMPE NE MARCHE PLUS
+energie,problème électricité!?
+energie,BESOIN DE PANNEAUX SOLAIRES!?
+energie,tous les générateurs sont en panne?
+energie,POMPA MAKHDAMACH!?
+energie,panne courante electrique?
+energie,MOTEUR DE PUITS EN PANNE
+energie,khassni l'energie solaire?
+energie,PANNEAU SOLAIRE NE CHARGE PAS
+energie,onduleur en panne!
+energie,BATTERIE DE POMPE VIDE!
+energie,TENSION ÉLECTRIQUE INSTABLE!?
+energie,installation photovoltaique!?
+energie,photovoltaique pour pompage!?
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS
+energie,ONDULEUR SOLAIRE HYBRIDE?
+energie,batterie gel 12v!
+energie,électricité solaire champ?
+energie,groupe electrogene!
+energie,installation de panneaux pour pompe?
+energie,j ai 2 hectare et je veux implementer une pompe!?
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,je veux installer une pompe sur mon champ de 5 hectares!
+energie,quelle pompe pour 2 hectares!
+energie,pompe d eau pour champ
+energie,implementer une pompe agricole!
+energie,j ai besoin d une pompe!
+energie,acheter une pompe!?
+energie,POMPE POUR ARROSER MON CHAMP
+energie,INSTALLER POMPE EAU!
+energie,pompe electrique agricole?
+energie,pompe solaire pour mon exploitation?
+energie,quelle puissance de pompe pour 1 ha!
+energie,BESOIN D UNE MOTOPOMPE
+energie,motopompe pour irrigation?
+energie,pompe submersible puits!
+energie,JE VEUX UNE POMPE D EAU?
+energie,ACHETER MOTOPOMPE MAROC?
+energie,J AI BESOIN D UN POPME?
+energie,cherche ponpe!?
+energie,popme d'eau
+plantation,je veux planter un hectare de ble!?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP?
+plantation,comment planter du mais!
+plantation,PROJET DE CULTURE SUR 5 HECTARES!?
+plantation,PLANTER DES TOMATES SUR 5000M2!?
+plantation,estimer les besoins pour plantation?
+plantation,commencer un projet agricole!?
+plantation,jachere et plantation
+plantation,besoin de graines et engrais!
+plantation,combien de plants pour un ha!?
+plantation,PLANTER UN HECTARE DE MAIS!?
+plantation,SURFACE AGRICOLE ET SEMIS?
+plantation,MON PROJET DE CULTURE!?
+plantation,culture maraîchère!?
+plantation,CULTURE DE BLÉ TENDRE!?
+plantation,j ai 1 hectare et je veux planter
+plantation,estimation plantation projet!
+plantation,besoin de conseil pour planter?
+plantation,j ai 2 hectare et je veux plantee de tomate!?
+plantation,je veux planter des tomates sur 2 hectares
+plantation,projet de 3 hectares de ble?
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS?
+plantation,je veux plantee 2 hectare!
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC
+plantation,quelle quantité de semences pour 2 ha!?
+maladie_traitement,j'ai une maladie sur mes plantes?
+maladie_traitement,les feuilles de mes tomates jaunissent!?
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP!?
+maladie_traitement,MES PLANTES SONT MALADES?
+maladie_traitement,pucerons sur mes cultures!?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES!?
+maladie_traitement,COMMENT SOIGNER MES ARBRES!?
+maladie_traitement,pesticide pour blé!
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!
+maladie_traitement,MES TOMATES SONT ATTAQUÉES PAR UNE MALADIE!?
+maladie_traitement,insectes détruisent ma récolte
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE?
+maladie_traitement,fongicide bio pour olivier
+maladie_traitement,produit phytosanitaire besoin!
+maladie_traitement,quel traitement pour la jaunisse des feuilles!?
+irrigation_gag,J'ai un problème d'eau dans mon champ!
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE!?
+irrigation_gag,plantes ne poussent pas bien manque d'eau!?
+irrigation_gag,عندي مشكل فالماء
+irrigation_gag,probleme d irrigation!?
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE
+irrigation_gag,tuyau percé?
+irrigation_gag,economie d eau!?
+irrigation_gag,besoin de tuyaux 16mm!
+irrigation_gag,programmer arrosage!?
+irrigation_gag,KIT GOUTTE A GOUTTE!?
+irrigation_gag,goutte a goutte!
+irrigation_gag,tuyau pehd 16mm?
+irrigation_gag,accessoires pour goutte à goutte!?
+irrigation_gag,vannes pour tuyaux!?
+irrigation_gag,chercher des goutteurs!?
+irrigation_gag,besoin de tuyaux perces
+irrigation_gag,ARROSAGE LOCALISÉ?
+irrigation_gag,SYSTEME DE MICRO ARROSAGE!
+irrigation_gag,pompe pour petit tuyau!?
+irrigation_gag,KIT DE DÉRIVATION
+irrigation_gag,répartiteur d'eau!?
+irrigation_gag,distributeur goutte à goutte?
+irrigation_gag,économiseur d'eau maroc!
+irrigation_aspersion,besoin d un asperseur!?
+irrigation_aspersion,IRRIGATION PAR ASPERSION!?
+irrigation_aspersion,pivot agricole?
+irrigation_aspersion,canon a eau!?
+irrigation_aspersion,SPRINKLER
+irrigation_aspersion,SYSTEME PIVOT!
+irrigation_aspersion,ARROSAGE PAR CANON!
+irrigation_aspersion,POMPE POUR ASPERSEUR!
+irrigation_aspersion,tuyaux pour aspersion
+irrigation_aspersion,CANONS D ARROSAGE!?
+irrigation_aspersion,SPRINKLEURS!
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL!
+irrigation_aspersion,cherche asperseurs!?
+irrigation_aspersion,DEVIS POUR ASPERSION!
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE!?
+irrigation_aspersion,arroseurs automatiques!
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP?
+irrigation_aspersion,pivot mobile irrigation!?
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES!
+irrigation_aspersion,ARROSAGE PAR LE HAUT!
+energie,LA POMPE NE MARCHE PLUS!
+energie,problème électricité?
+energie,besoin de panneaux solaires
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE?
+energie,pompa makhdamach?
+energie,PANNE COURANTE ELECTRIQUE!?
+energie,MOTEUR DE PUITS EN PANNE?
+energie,khassni l'energie solaire
+energie,PANNEAU SOLAIRE NE CHARGE PAS!?
+energie,ONDULEUR EN PANNE!
+energie,batterie de pompe vide?
+energie,tension électrique instable!?
+energie,installation photovoltaique!?
+energie,photovoltaique pour pompage!
+energie,panneaux solaires monocristallins!
+energie,onduleur solaire hybride?
+energie,BATTERIE GEL 12V!
+energie,électricité solaire champ!
+energie,groupe electrogene
+energie,installation de panneaux pour pompe!
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE!?
+energie,besoin d une pompe pour mes hectares?
+energie,je veux installer une pompe sur mon champ de 5 hectares!
+energie,quelle pompe pour 2 hectares?
+energie,pompe d eau pour champ?
+energie,implementer une pompe agricole?
+energie,J AI BESOIN D UNE POMPE!?
+energie,acheter une pompe!?
+energie,POMPE POUR ARROSER MON CHAMP
+energie,INSTALLER POMPE EAU!
+energie,pompe electrique agricole?
+energie,POMPE SOLAIRE POUR MON EXPLOITATION!?
+energie,quelle puissance de pompe pour 1 ha!?
+energie,besoin d une motopompe?
+energie,motopompe pour irrigation!?
+energie,POMPE SUBMERSIBLE PUITS!?
+energie,JE VEUX UNE POMPE D EAU!
+energie,acheter motopompe maroc!
+energie,j ai besoin d un popme!?
+energie,cherche ponpe!?
+energie,popme d'eau!
+plantation,JE VEUX PLANTER UN HECTARE DE BLE!
+plantation,BESOIN DE SEMENCES POUR MON CHAMP!?
+plantation,comment planter du mais!?
+plantation,PROJET DE CULTURE SUR 5 HECTARES!?
+plantation,planter des tomates sur 5000m2?
+plantation,ESTIMER LES BESOINS POUR PLANTATION?
+plantation,commencer un projet agricole?
+plantation,JACHERE ET PLANTATION!?
+plantation,besoin de graines et engrais!
+plantation,combien de plants pour un ha!
+plantation,planter un hectare de mais
+plantation,SURFACE AGRICOLE ET SEMIS!?
+plantation,MON PROJET DE CULTURE!?
+plantation,CULTURE MARAÎCHÈRE!
+plantation,CULTURE DE BLÉ TENDRE?
+plantation,j ai 1 hectare et je veux planter!
+plantation,ESTIMATION PLANTATION PROJET!?
+plantation,besoin de conseil pour planter?
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE
+plantation,je veux planter des tomates sur 2 hectares
+plantation,projet de 3 hectares de ble!
+plantation,comment planter 10 hectares de mais!?
+plantation,JE VEUX PLANTEE 2 HECTARE!
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC
+plantation,quelle quantité de semences pour 2 ha
+maladie_traitement,j'ai une maladie sur mes plantes!
+maladie_traitement,les feuilles de mes tomates jaunissent!
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP?
+maladie_traitement,MES PLANTES SONT MALADES
+maladie_traitement,pucerons sur mes cultures!?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES!?
+maladie_traitement,COMMENT SOIGNER MES ARBRES!?
+maladie_traitement,PESTICIDE POUR BLÉ
+maladie_traitement,taches noires sur les feuilles!?
+maladie_traitement,mes tomates sont attaquées par une maladie!
+maladie_traitement,INSECTES DÉTRUISENT MA RÉCOLTE!
+maladie_traitement,carence en fer traitement rapide!
+maladie_traitement,fongicide bio pour olivier!?
+maladie_traitement,produit phytosanitaire besoin!?
+maladie_traitement,quel traitement pour la jaunisse des feuilles!
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP!?
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE
+irrigation_gag,plantes ne poussent pas bien manque d'eau!?
+irrigation_gag,عندي مشكل فالماء
+irrigation_gag,probleme d irrigation!?
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE
+irrigation_gag,tuyau percé!?
+irrigation_gag,ECONOMIE D EAU?
+irrigation_gag,BESOIN DE TUYAUX 16MM!
+irrigation_gag,PROGRAMMER ARROSAGE!?
+irrigation_gag,KIT GOUTTE A GOUTTE!
+irrigation_gag,goutte a goutte!
+irrigation_gag,TUYAU PEHD 16MM?
+irrigation_gag,accessoires pour goutte à goutte?
+irrigation_gag,VANNES POUR TUYAUX!?
+irrigation_gag,CHERCHER DES GOUTTEURS!
+irrigation_gag,besoin de tuyaux perces
+irrigation_gag,arrosage localisé!
+irrigation_gag,systeme de micro arrosage
+irrigation_gag,pompe pour petit tuyau!
+irrigation_gag,KIT DE DÉRIVATION!?
+irrigation_gag,RÉPARTITEUR D'EAU?
+irrigation_gag,distributeur goutte à goutte!
+irrigation_gag,économiseur d'eau maroc!?
+irrigation_aspersion,BESOIN D UN ASPERSEUR!?
+irrigation_aspersion,IRRIGATION PAR ASPERSION!
+irrigation_aspersion,PIVOT AGRICOLE!
+irrigation_aspersion,CANON A EAU
+irrigation_aspersion,sprinkler!?
+irrigation_aspersion,systeme pivot!
+irrigation_aspersion,ARROSAGE PAR CANON?
+irrigation_aspersion,POMPE POUR ASPERSEUR!?
+irrigation_aspersion,tuyaux pour aspersion?
+irrigation_aspersion,canons d arrosage!?
+irrigation_aspersion,sprinkleurs!?
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL!
+irrigation_aspersion,cherche asperseurs?
+irrigation_aspersion,DEVIS POUR ASPERSION!
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE!?
+irrigation_aspersion,arroseurs automatiques?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP
+irrigation_aspersion,PIVOT MOBILE IRRIGATION?
+irrigation_aspersion,matériel aspersion céréales!?
+irrigation_aspersion,ARROSAGE PAR LE HAUT
+energie,la pompe ne marche plus
+energie,problème électricité
+energie,besoin de panneaux solaires!?
+energie,tous les générateurs sont en panne?
+energie,pompa makhdamach!?
+energie,PANNE COURANTE ELECTRIQUE?
+energie,MOTEUR DE PUITS EN PANNE?
+energie,KHASSNI L'ENERGIE SOLAIRE
+energie,PANNEAU SOLAIRE NE CHARGE PAS!?
+energie,onduleur en panne!
+energie,batterie de pompe vide!?
+energie,TENSION ÉLECTRIQUE INSTABLE?
+energie,INSTALLATION PHOTOVOLTAIQUE!?
+energie,photovoltaique pour pompage
+energie,panneaux solaires monocristallins!?
+energie,ONDULEUR SOLAIRE HYBRIDE!
+energie,BATTERIE GEL 12V?
+energie,ÉLECTRICITÉ SOLAIRE CHAMP?
+energie,GROUPE ELECTROGENE
+energie,INSTALLATION DE PANNEAUX POUR POMPE!?
+energie,j ai 2 hectare et je veux implementer une pompe!
+energie,BESOIN D UNE POMPE POUR MES HECTARES?
+energie,je veux installer une pompe sur mon champ de 5 hectares!?
+energie,quelle pompe pour 2 hectares!?
+energie,POMPE D EAU POUR CHAMP
+energie,IMPLEMENTER UNE POMPE AGRICOLE?
+energie,j ai besoin d une pompe
+energie,ACHETER UNE POMPE!
+energie,pompe pour arroser mon champ!?
+energie,installer pompe eau!
+energie,POMPE ELECTRIQUE AGRICOLE
+energie,POMPE SOLAIRE POUR MON EXPLOITATION
+energie,quelle puissance de pompe pour 1 ha!?
+energie,besoin d une motopompe!
+energie,motopompe pour irrigation?
+energie,POMPE SUBMERSIBLE PUITS!
+energie,JE VEUX UNE POMPE D EAU!?
+energie,ACHETER MOTOPOMPE MAROC!
+energie,J AI BESOIN D UN POPME!?
+energie,CHERCHE PONPE!
+energie,POPME D'EAU
+plantation,je veux planter un hectare de ble?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP!?
+plantation,COMMENT PLANTER DU MAIS?
+plantation,projet de culture sur 5 hectares!?
+plantation,planter des tomates sur 5000m2!?
+plantation,ESTIMER LES BESOINS POUR PLANTATION!
+plantation,COMMENCER UN PROJET AGRICOLE?
+plantation,JACHERE ET PLANTATION!?
+plantation,besoin de graines et engrais?
+plantation,combien de plants pour un ha!
+plantation,planter un hectare de mais
+plantation,SURFACE AGRICOLE ET SEMIS!?
+plantation,MON PROJET DE CULTURE!?
+plantation,culture maraîchère!?
+plantation,CULTURE DE BLÉ TENDRE
+plantation,j ai 1 hectare et je veux planter!
+plantation,estimation plantation projet
+plantation,BESOIN DE CONSEIL POUR PLANTER?
+plantation,j ai 2 hectare et je veux plantee de tomate!
+plantation,je veux planter des tomates sur 2 hectares
+plantation,PROJET DE 3 HECTARES DE BLE
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS
+plantation,je veux plantee 2 hectare!
+plantation,j ai 5 hectare je veux cultiver au maroc!
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA!?
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES!?
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP?
+maladie_traitement,mes plantes sont malades!?
+maladie_traitement,pucerons sur mes cultures!?
+maladie_traitement,traitement contre les insectes?
+maladie_traitement,COMMENT SOIGNER MES ARBRES!?
+maladie_traitement,pesticide pour blé!?
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES?
+maladie_traitement,mes tomates sont attaquées par une maladie?
+maladie_traitement,insectes détruisent ma récolte!
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE!
+maladie_traitement,fongicide bio pour olivier!
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN!?
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES
+irrigation_gag,J'ai un problème d'eau dans mon champ
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE!?
+irrigation_gag,plantes ne poussent pas bien manque d'eau!?
+irrigation_gag,عندي مشكل فالماء!
+irrigation_gag,probleme d irrigation
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE?
+irrigation_gag,tuyau percé!?
+irrigation_gag,ECONOMIE D EAU?
+irrigation_gag,besoin de tuyaux 16mm
+irrigation_gag,PROGRAMMER ARROSAGE!
+irrigation_gag,kit goutte a goutte!
+irrigation_gag,GOUTTE A GOUTTE!?
+irrigation_gag,tuyau pehd 16mm!
+irrigation_gag,ACCESSOIRES POUR GOUTTE À GOUTTE!
+irrigation_gag,VANNES POUR TUYAUX?
+irrigation_gag,chercher des goutteurs?
+irrigation_gag,besoin de tuyaux perces?
+irrigation_gag,arrosage localisé!
+irrigation_gag,SYSTEME DE MICRO ARROSAGE
+irrigation_gag,POMPE POUR PETIT TUYAU!
+irrigation_gag,kit de dérivation
+irrigation_gag,répartiteur d'eau!?
+irrigation_gag,distributeur goutte à goutte!?
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC!
+irrigation_aspersion,BESOIN D UN ASPERSEUR!
+irrigation_aspersion,IRRIGATION PAR ASPERSION?
+irrigation_aspersion,PIVOT AGRICOLE?
+irrigation_aspersion,canon a eau?
+irrigation_aspersion,SPRINKLER?
+irrigation_aspersion,systeme pivot!
+irrigation_aspersion,ARROSAGE PAR CANON!?
+irrigation_aspersion,pompe pour asperseur?
+irrigation_aspersion,TUYAUX POUR ASPERSION?
+irrigation_aspersion,CANONS D ARROSAGE!
+irrigation_aspersion,SPRINKLEURS!
+irrigation_aspersion,installation pivot central
+irrigation_aspersion,CHERCHE ASPERSEURS!?
+irrigation_aspersion,DEVIS POUR ASPERSION?
+irrigation_aspersion,SYSTEME PLUIE ARTIFICIELLE!?
+irrigation_aspersion,arroseurs automatiques!?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP?
+irrigation_aspersion,PIVOT MOBILE IRRIGATION?
+irrigation_aspersion,matériel aspersion céréales
+irrigation_aspersion,ARROSAGE PAR LE HAUT?
+energie,LA POMPE NE MARCHE PLUS?
+energie,PROBLÈME ÉLECTRICITÉ!
+energie,besoin de panneaux solaires!
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE!?
+energie,POMPA MAKHDAMACH
+energie,PANNE COURANTE ELECTRIQUE!
+energie,moteur de puits en panne!?
+energie,KHASSNI L'ENERGIE SOLAIRE
+energie,PANNEAU SOLAIRE NE CHARGE PAS!
+energie,ONDULEUR EN PANNE!?
+energie,BATTERIE DE POMPE VIDE!?
+energie,tension électrique instable!
+energie,installation photovoltaique!?
+energie,photovoltaique pour pompage!?
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS!
+energie,ONDULEUR SOLAIRE HYBRIDE!
+energie,batterie gel 12v!
+energie,électricité solaire champ!?
+energie,GROUPE ELECTROGENE!?
+energie,INSTALLATION DE PANNEAUX POUR POMPE!?
+energie,j ai 2 hectare et je veux implementer une pompe
+energie,besoin d une pompe pour mes hectares
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!
+energie,quelle pompe pour 2 hectares
+energie,POMPE D EAU POUR CHAMP!
+energie,implementer une pompe agricole?
+energie,J AI BESOIN D UNE POMPE!
+energie,ACHETER UNE POMPE!
+energie,POMPE POUR ARROSER MON CHAMP!?
+energie,INSTALLER POMPE EAU!?
+energie,pompe electrique agricole!
+energie,POMPE SOLAIRE POUR MON EXPLOITATION?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA!
+energie,BESOIN D UNE MOTOPOMPE!
+energie,motopompe pour irrigation!?
+energie,pompe submersible puits!
+energie,je veux une pompe d eau!
+energie,acheter motopompe maroc!
+energie,j ai besoin d un popme
+energie,cherche ponpe?
+energie,POPME D'EAU
+plantation,je veux planter un hectare de ble!?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP!?
+plantation,comment planter du mais!?
+plantation,projet de culture sur 5 hectares!?
+plantation,planter des tomates sur 5000m2!?
+plantation,estimer les besoins pour plantation?
+plantation,COMMENCER UN PROJET AGRICOLE!?
+plantation,JACHERE ET PLANTATION!?
+plantation,BESOIN DE GRAINES ET ENGRAIS!
+plantation,combien de plants pour un ha!
+plantation,PLANTER UN HECTARE DE MAIS
+plantation,surface agricole et semis!
+plantation,MON PROJET DE CULTURE
+plantation,culture maraîchère?
+plantation,CULTURE DE BLÉ TENDRE!
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER!
+plantation,ESTIMATION PLANTATION PROJET!
+plantation,BESOIN DE CONSEIL POUR PLANTER?
+plantation,j ai 2 hectare et je veux plantee de tomate!?
+plantation,je veux planter des tomates sur 2 hectares!
+plantation,PROJET DE 3 HECTARES DE BLE!?
+plantation,comment planter 10 hectares de mais?
+plantation,JE VEUX PLANTEE 2 HECTARE?
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC?
+plantation,quelle quantité de semences pour 2 ha!?
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT!
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP
+maladie_traitement,mes plantes sont malades?
+maladie_traitement,pucerons sur mes cultures!?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES!?
+maladie_traitement,comment soigner mes arbres!?
+maladie_traitement,PESTICIDE POUR BLÉ!?
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!?
+maladie_traitement,mes tomates sont attaquées par une maladie!?
+maladie_traitement,INSECTES DÉTRUISENT MA RÉCOLTE
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE!?
+maladie_traitement,fongicide bio pour olivier?
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN
+maladie_traitement,quel traitement pour la jaunisse des feuilles!
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP!?
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE?
+irrigation_gag,PLANTES NE POUSSENT PAS BIEN MANQUE D'EAU?
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,PROBLEME D IRRIGATION
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE!
+irrigation_gag,TUYAU PERCÉ!?
+irrigation_gag,economie d eau
+irrigation_gag,besoin de tuyaux 16mm!
+irrigation_gag,PROGRAMMER ARROSAGE!
+irrigation_gag,kit goutte a goutte?
+irrigation_gag,goutte a goutte!?
+irrigation_gag,tuyau pehd 16mm!
+irrigation_gag,accessoires pour goutte à goutte!?
+irrigation_gag,VANNES POUR TUYAUX!
+irrigation_gag,CHERCHER DES GOUTTEURS?
+irrigation_gag,BESOIN DE TUYAUX PERCES?
+irrigation_gag,ARROSAGE LOCALISÉ!
+irrigation_gag,systeme de micro arrosage?
+irrigation_gag,pompe pour petit tuyau!
+irrigation_gag,KIT DE DÉRIVATION?
+irrigation_gag,répartiteur d'eau?
+irrigation_gag,distributeur goutte à goutte!?
+irrigation_gag,économiseur d'eau maroc!
+irrigation_aspersion,BESOIN D UN ASPERSEUR!?
+irrigation_aspersion,irrigation par aspersion!
+irrigation_aspersion,PIVOT AGRICOLE!?
+irrigation_aspersion,CANON A EAU!?
+irrigation_aspersion,sprinkler?
+irrigation_aspersion,SYSTEME PIVOT?
+irrigation_aspersion,ARROSAGE PAR CANON?
+irrigation_aspersion,POMPE POUR ASPERSEUR!?
+irrigation_aspersion,tuyaux pour aspersion!
+irrigation_aspersion,canons d arrosage!?
+irrigation_aspersion,SPRINKLEURS
+irrigation_aspersion,installation pivot central!
+irrigation_aspersion,CHERCHE ASPERSEURS?
+irrigation_aspersion,DEVIS POUR ASPERSION?
+irrigation_aspersion,systeme pluie artificielle!?
+irrigation_aspersion,ARROSEURS AUTOMATIQUES!?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP!
+irrigation_aspersion,PIVOT MOBILE IRRIGATION!?
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES!?
+irrigation_aspersion,arrosage par le haut!?
+energie,LA POMPE NE MARCHE PLUS?
+energie,problème électricité!?
+energie,BESOIN DE PANNEAUX SOLAIRES?
+energie,tous les générateurs sont en panne!
+energie,POMPA MAKHDAMACH?
+energie,PANNE COURANTE ELECTRIQUE
+energie,MOTEUR DE PUITS EN PANNE?
+energie,KHASSNI L'ENERGIE SOLAIRE
+energie,panneau solaire ne charge pas?
+energie,onduleur en panne!?
+energie,BATTERIE DE POMPE VIDE
+energie,tension électrique instable!
+energie,installation photovoltaique!?
+energie,PHOTOVOLTAIQUE POUR POMPAGE?
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS!
+energie,ONDULEUR SOLAIRE HYBRIDE!
+energie,BATTERIE GEL 12V!
+energie,ÉLECTRICITÉ SOLAIRE CHAMP?
+energie,groupe electrogene!?
+energie,installation de panneaux pour pompe!?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE
+energie,besoin d une pompe pour mes hectares!?
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!?
+energie,QUELLE POMPE POUR 2 HECTARES!
+energie,pompe d eau pour champ!?
+energie,implementer une pompe agricole!?
+energie,J AI BESOIN D UNE POMPE!
+energie,acheter une pompe!?
+energie,pompe pour arroser mon champ
+energie,INSTALLER POMPE EAU
+energie,pompe electrique agricole!
+energie,pompe solaire pour mon exploitation?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA!?
+energie,besoin d une motopompe!?
+energie,motopompe pour irrigation!?
+energie,POMPE SUBMERSIBLE PUITS!
+energie,je veux une pompe d eau!?
+energie,ACHETER MOTOPOMPE MAROC!
+energie,J AI BESOIN D UN POPME?
+energie,cherche ponpe!?
+energie,popme d'eau?
+plantation,je veux planter un hectare de ble!
+plantation,besoin de semences pour mon champ!?
+plantation,comment planter du mais!
+plantation,PROJET DE CULTURE SUR 5 HECTARES?
+plantation,planter des tomates sur 5000m2?
+plantation,estimer les besoins pour plantation!
+plantation,COMMENCER UN PROJET AGRICOLE
+plantation,JACHERE ET PLANTATION?
+plantation,BESOIN DE GRAINES ET ENGRAIS
+plantation,COMBIEN DE PLANTS POUR UN HA
+plantation,PLANTER UN HECTARE DE MAIS?
+plantation,surface agricole et semis
+plantation,mon projet de culture
+plantation,culture maraîchère!
+plantation,CULTURE DE BLÉ TENDRE!?
+plantation,j ai 1 hectare et je veux planter!?
+plantation,estimation plantation projet!
+plantation,BESOIN DE CONSEIL POUR PLANTER
+plantation,j ai 2 hectare et je veux plantee de tomate!
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES!?
+plantation,projet de 3 hectares de ble!
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS!
+plantation,je veux plantee 2 hectare?
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC
+plantation,quelle quantité de semences pour 2 ha!?
+maladie_traitement,j'ai une maladie sur mes plantes?
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP!?
+maladie_traitement,mes plantes sont malades!
+maladie_traitement,PUCERONS SUR MES CULTURES!?
+maladie_traitement,traitement contre les insectes?
+maladie_traitement,COMMENT SOIGNER MES ARBRES!?
+maladie_traitement,pesticide pour blé!
+maladie_traitement,taches noires sur les feuilles!?
+maladie_traitement,mes tomates sont attaquées par une maladie!?
+maladie_traitement,insectes détruisent ma récolte!
+maladie_traitement,carence en fer traitement rapide!
+maladie_traitement,fongicide bio pour olivier!?
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN!?
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES!
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE!?
+irrigation_gag,plantes ne poussent pas bien manque d'eau!
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,PROBLEME D IRRIGATION!
+irrigation_gag,installation goutte a goutte?
+irrigation_gag,tuyau percé!?
+irrigation_gag,ECONOMIE D EAU!
+irrigation_gag,BESOIN DE TUYAUX 16MM!?
+irrigation_gag,PROGRAMMER ARROSAGE
+irrigation_gag,kit goutte a goutte!
+irrigation_gag,GOUTTE A GOUTTE!
+irrigation_gag,tuyau pehd 16mm!?
+irrigation_gag,ACCESSOIRES POUR GOUTTE À GOUTTE?
+irrigation_gag,vannes pour tuyaux
+irrigation_gag,chercher des goutteurs!
+irrigation_gag,BESOIN DE TUYAUX PERCES!?
+irrigation_gag,ARROSAGE LOCALISÉ!?
+irrigation_gag,SYSTEME DE MICRO ARROSAGE!
+irrigation_gag,pompe pour petit tuyau
+irrigation_gag,kit de dérivation?
+irrigation_gag,RÉPARTITEUR D'EAU!
+irrigation_gag,distributeur goutte à goutte
+irrigation_gag,économiseur d'eau maroc!?
+irrigation_aspersion,BESOIN D UN ASPERSEUR
+irrigation_aspersion,IRRIGATION PAR ASPERSION
+irrigation_aspersion,PIVOT AGRICOLE!?
+irrigation_aspersion,canon a eau!?
+irrigation_aspersion,SPRINKLER!?
+irrigation_aspersion,SYSTEME PIVOT!?
+irrigation_aspersion,arrosage par canon!
+irrigation_aspersion,pompe pour asperseur!?
+irrigation_aspersion,tuyaux pour aspersion!
+irrigation_aspersion,canons d arrosage?
+irrigation_aspersion,sprinkleurs?
+irrigation_aspersion,installation pivot central?
+irrigation_aspersion,cherche asperseurs!
+irrigation_aspersion,devis pour aspersion!?
+irrigation_aspersion,systeme pluie artificielle!
+irrigation_aspersion,ARROSEURS AUTOMATIQUES
+irrigation_aspersion,pistolet d arrosage champ!?
+irrigation_aspersion,pivot mobile irrigation!?
+irrigation_aspersion,matériel aspersion céréales!?
+irrigation_aspersion,arrosage par le haut!?
+energie,LA POMPE NE MARCHE PLUS?
+energie,PROBLÈME ÉLECTRICITÉ
+energie,BESOIN DE PANNEAUX SOLAIRES!?
+energie,tous les générateurs sont en panne!?
+energie,POMPA MAKHDAMACH!?
+energie,PANNE COURANTE ELECTRIQUE!?
+energie,moteur de puits en panne!
+energie,khassni l'energie solaire?
+energie,panneau solaire ne charge pas!?
+energie,ONDULEUR EN PANNE!?
+energie,batterie de pompe vide!
+energie,TENSION ÉLECTRIQUE INSTABLE!
+energie,installation photovoltaique!
+energie,photovoltaique pour pompage?
+energie,panneaux solaires monocristallins
+energie,ONDULEUR SOLAIRE HYBRIDE!
+energie,batterie gel 12v!
+energie,électricité solaire champ!?
+energie,GROUPE ELECTROGENE
+energie,installation de panneaux pour pompe!
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE!?
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!?
+energie,quelle pompe pour 2 hectares
+energie,POMPE D EAU POUR CHAMP!?
+energie,IMPLEMENTER UNE POMPE AGRICOLE!?
+energie,j ai besoin d une pompe!
+energie,ACHETER UNE POMPE!?
+energie,POMPE POUR ARROSER MON CHAMP!?
+energie,INSTALLER POMPE EAU
+energie,pompe electrique agricole?
+energie,pompe solaire pour mon exploitation!?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA?
+energie,besoin d une motopompe
+energie,MOTOPOMPE POUR IRRIGATION!?
+energie,pompe submersible puits!?
+energie,je veux une pompe d eau!
+energie,acheter motopompe maroc?
+energie,j ai besoin d un popme!?
+energie,CHERCHE PONPE!?
+energie,popme d'eau!?
+plantation,JE VEUX PLANTER UN HECTARE DE BLE!?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP
+plantation,COMMENT PLANTER DU MAIS
+plantation,PROJET DE CULTURE SUR 5 HECTARES!
+plantation,planter des tomates sur 5000m2!?
+plantation,estimer les besoins pour plantation!?
+plantation,COMMENCER UN PROJET AGRICOLE!?
+plantation,JACHERE ET PLANTATION!
+plantation,BESOIN DE GRAINES ET ENGRAIS!?
+plantation,COMBIEN DE PLANTS POUR UN HA!?
+plantation,PLANTER UN HECTARE DE MAIS!
+plantation,SURFACE AGRICOLE ET SEMIS!?
+plantation,mon projet de culture!
+plantation,culture maraîchère
+plantation,culture de blé tendre!?
+plantation,j ai 1 hectare et je veux planter!?
+plantation,ESTIMATION PLANTATION PROJET?
+plantation,BESOIN DE CONSEIL POUR PLANTER!
+plantation,j ai 2 hectare et je veux plantee de tomate!?
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES
+plantation,PROJET DE 3 HECTARES DE BLE!?
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS!?
+plantation,JE VEUX PLANTEE 2 HECTARE!?
+plantation,J AI 5 HECTARE JE VEUX CULTIVER AU MAROC?
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA?
+maladie_traitement,j'ai une maladie sur mes plantes!
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT?
+maladie_traitement,besoin d un fongicide pour mon champ!
+maladie_traitement,MES PLANTES SONT MALADES?
+maladie_traitement,PUCERONS SUR MES CULTURES!?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES!?
+maladie_traitement,comment soigner mes arbres?
+maladie_traitement,PESTICIDE POUR BLÉ!?
+maladie_traitement,taches noires sur les feuilles?
+maladie_traitement,mes tomates sont attaquées par une maladie!?
+maladie_traitement,insectes détruisent ma récolte
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE
+maladie_traitement,fongicide bio pour olivier?
+maladie_traitement,produit phytosanitaire besoin!
+maladie_traitement,quel traitement pour la jaunisse des feuilles!
+irrigation_gag,J'ai un problème d'eau dans mon champ?
+irrigation_gag,problème irrigation goutte à goutte
+irrigation_gag,plantes ne poussent pas bien manque d'eau!?
+irrigation_gag,عندي مشكل فالماء!
+irrigation_gag,probleme d irrigation!?
+irrigation_gag,installation goutte a goutte
+irrigation_gag,TUYAU PERCÉ
+irrigation_gag,ECONOMIE D EAU!
+irrigation_gag,BESOIN DE TUYAUX 16MM?
+irrigation_gag,PROGRAMMER ARROSAGE?
+irrigation_gag,KIT GOUTTE A GOUTTE
+irrigation_gag,GOUTTE A GOUTTE!?
+irrigation_gag,TUYAU PEHD 16MM?
+irrigation_gag,ACCESSOIRES POUR GOUTTE À GOUTTE!
+irrigation_gag,vannes pour tuyaux!
+irrigation_gag,CHERCHER DES GOUTTEURS!?
+irrigation_gag,besoin de tuyaux perces?
+irrigation_gag,arrosage localisé!?
+irrigation_gag,SYSTEME DE MICRO ARROSAGE?
+irrigation_gag,pompe pour petit tuyau?
+irrigation_gag,KIT DE DÉRIVATION!?
+irrigation_gag,RÉPARTITEUR D'EAU
+irrigation_gag,distributeur goutte à goutte!?
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC
+irrigation_aspersion,besoin d un asperseur?
+irrigation_aspersion,IRRIGATION PAR ASPERSION?
+irrigation_aspersion,PIVOT AGRICOLE!
+irrigation_aspersion,CANON A EAU!
+irrigation_aspersion,SPRINKLER!
+irrigation_aspersion,systeme pivot?
+irrigation_aspersion,arrosage par canon!?
+irrigation_aspersion,pompe pour asperseur
+irrigation_aspersion,tuyaux pour aspersion?
+irrigation_aspersion,CANONS D ARROSAGE?
+irrigation_aspersion,sprinkleurs?
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL?
+irrigation_aspersion,cherche asperseurs!?
+irrigation_aspersion,DEVIS POUR ASPERSION?
+irrigation_aspersion,systeme pluie artificielle!?
+irrigation_aspersion,arroseurs automatiques!?
+irrigation_aspersion,pistolet d arrosage champ
+irrigation_aspersion,pivot mobile irrigation!?
+irrigation_aspersion,matériel aspersion céréales!?
+irrigation_aspersion,ARROSAGE PAR LE HAUT?
+energie,la pompe ne marche plus!
+energie,PROBLÈME ÉLECTRICITÉ!?
+energie,BESOIN DE PANNEAUX SOLAIRES!?
+energie,tous les générateurs sont en panne!?
+energie,POMPA MAKHDAMACH!
+energie,PANNE COURANTE ELECTRIQUE?
+energie,moteur de puits en panne!?
+energie,KHASSNI L'ENERGIE SOLAIRE
+energie,panneau solaire ne charge pas
+energie,ONDULEUR EN PANNE!?
+energie,BATTERIE DE POMPE VIDE!
+energie,TENSION ÉLECTRIQUE INSTABLE?
+energie,installation photovoltaique!
+energie,photovoltaique pour pompage?
+energie,panneaux solaires monocristallins
+energie,onduleur solaire hybride?
+energie,batterie gel 12v!
+energie,électricité solaire champ!?
+energie,GROUPE ELECTROGENE!?
+energie,INSTALLATION DE PANNEAUX POUR POMPE!?
+energie,j ai 2 hectare et je veux implementer une pompe!?
+energie,besoin d une pompe pour mes hectares
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!?
+energie,QUELLE POMPE POUR 2 HECTARES!?
+energie,pompe d eau pour champ!?
+energie,implementer une pompe agricole?
+energie,j ai besoin d une pompe!
+energie,acheter une pompe?
+energie,POMPE POUR ARROSER MON CHAMP?
+energie,installer pompe eau?
+energie,pompe electrique agricole?
+energie,pompe solaire pour mon exploitation
+energie,quelle puissance de pompe pour 1 ha?
+energie,BESOIN D UNE MOTOPOMPE!?
+energie,MOTOPOMPE POUR IRRIGATION!?
+energie,POMPE SUBMERSIBLE PUITS!?
+energie,JE VEUX UNE POMPE D EAU!?
+energie,ACHETER MOTOPOMPE MAROC!?
+energie,j ai besoin d un popme
+energie,CHERCHE PONPE?
+energie,popme d'eau
+plantation,je veux planter un hectare de ble?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP!
+plantation,COMMENT PLANTER DU MAIS!
+plantation,projet de culture sur 5 hectares!
+plantation,PLANTER DES TOMATES SUR 5000M2!?
+plantation,estimer les besoins pour plantation!
+plantation,commencer un projet agricole!?
+plantation,jachere et plantation!?
+plantation,BESOIN DE GRAINES ET ENGRAIS!
+plantation,COMBIEN DE PLANTS POUR UN HA!?
+plantation,planter un hectare de mais?
+plantation,SURFACE AGRICOLE ET SEMIS!
+plantation,mon projet de culture!
+plantation,culture maraîchère!?
+plantation,culture de blé tendre!
+plantation,j ai 1 hectare et je veux planter
+plantation,ESTIMATION PLANTATION PROJET!?
+plantation,BESOIN DE CONSEIL POUR PLANTER!
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE!?
+plantation,je veux planter des tomates sur 2 hectares?
+plantation,projet de 3 hectares de ble!?
+plantation,comment planter 10 hectares de mais?
+plantation,JE VEUX PLANTEE 2 HECTARE!
+plantation,j ai 5 hectare je veux cultiver au maroc
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA!?
+maladie_traitement,j'ai une maladie sur mes plantes
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT!
+maladie_traitement,besoin d un fongicide pour mon champ!?
+maladie_traitement,MES PLANTES SONT MALADES!?
+maladie_traitement,PUCERONS SUR MES CULTURES
+maladie_traitement,traitement contre les insectes!?
+maladie_traitement,COMMENT SOIGNER MES ARBRES
+maladie_traitement,PESTICIDE POUR BLÉ!
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!?
+maladie_traitement,mes tomates sont attaquées par une maladie?
+maladie_traitement,insectes détruisent ma récolte!
+maladie_traitement,carence en fer traitement rapide
+maladie_traitement,FONGICIDE BIO POUR OLIVIER!
+maladie_traitement,produit phytosanitaire besoin
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES
+irrigation_gag,J'ai un problème d'eau dans mon champ
+irrigation_gag,problème irrigation goutte à goutte
+irrigation_gag,plantes ne poussent pas bien manque d'eau!
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,probleme d irrigation!?
+irrigation_gag,installation goutte a goutte!
+irrigation_gag,tuyau percé!
+irrigation_gag,economie d eau!?
+irrigation_gag,besoin de tuyaux 16mm?
+irrigation_gag,programmer arrosage!
+irrigation_gag,kit goutte a goutte?
+irrigation_gag,goutte a goutte!?
+irrigation_gag,tuyau pehd 16mm!
+irrigation_gag,accessoires pour goutte à goutte
+irrigation_gag,VANNES POUR TUYAUX?
+irrigation_gag,chercher des goutteurs?
+irrigation_gag,BESOIN DE TUYAUX PERCES!?
+irrigation_gag,arrosage localisé!?
+irrigation_gag,systeme de micro arrosage
+irrigation_gag,pompe pour petit tuyau?
+irrigation_gag,kit de dérivation!?
+irrigation_gag,répartiteur d'eau?
+irrigation_gag,DISTRIBUTEUR GOUTTE À GOUTTE!?
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC
+irrigation_aspersion,BESOIN D UN ASPERSEUR!
+irrigation_aspersion,irrigation par aspersion
+irrigation_aspersion,PIVOT AGRICOLE?
+irrigation_aspersion,CANON A EAU?
+irrigation_aspersion,sprinkler!?
+irrigation_aspersion,SYSTEME PIVOT!
+irrigation_aspersion,arrosage par canon?
+irrigation_aspersion,pompe pour asperseur?
+irrigation_aspersion,TUYAUX POUR ASPERSION?
+irrigation_aspersion,canons d arrosage?
+irrigation_aspersion,sprinkleurs!?
+irrigation_aspersion,installation pivot central!
+irrigation_aspersion,CHERCHE ASPERSEURS!?
+irrigation_aspersion,DEVIS POUR ASPERSION?
+irrigation_aspersion,systeme pluie artificielle!
+irrigation_aspersion,ARROSEURS AUTOMATIQUES?
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP!?
+irrigation_aspersion,pivot mobile irrigation!?
+irrigation_aspersion,matériel aspersion céréales?
+irrigation_aspersion,ARROSAGE PAR LE HAUT?
+energie,la pompe ne marche plus!?
+energie,PROBLÈME ÉLECTRICITÉ
+energie,besoin de panneaux solaires
+energie,tous les générateurs sont en panne!
+energie,POMPA MAKHDAMACH!
+energie,panne courante electrique
+energie,MOTEUR DE PUITS EN PANNE
+energie,khassni l'energie solaire!
+energie,PANNEAU SOLAIRE NE CHARGE PAS!?
+energie,onduleur en panne!?
+energie,batterie de pompe vide!?
+energie,tension électrique instable!?
+energie,INSTALLATION PHOTOVOLTAIQUE?
+energie,PHOTOVOLTAIQUE POUR POMPAGE?
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS!?
+energie,ONDULEUR SOLAIRE HYBRIDE!
+energie,batterie gel 12v!?
+energie,ÉLECTRICITÉ SOLAIRE CHAMP?
+energie,GROUPE ELECTROGENE?
+energie,INSTALLATION DE PANNEAUX POUR POMPE!
+energie,j ai 2 hectare et je veux implementer une pompe?
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,je veux installer une pompe sur mon champ de 5 hectares!?
+energie,QUELLE POMPE POUR 2 HECTARES
+energie,POMPE D EAU POUR CHAMP!
+energie,implementer une pompe agricole!?
+energie,J AI BESOIN D UNE POMPE!
+energie,acheter une pompe?
+energie,pompe pour arroser mon champ?
+energie,installer pompe eau?
+energie,pompe electrique agricole!?
+energie,POMPE SOLAIRE POUR MON EXPLOITATION?
+energie,quelle puissance de pompe pour 1 ha
+energie,besoin d une motopompe!
+energie,motopompe pour irrigation
+energie,pompe submersible puits!?
+energie,JE VEUX UNE POMPE D EAU?
+energie,acheter motopompe maroc!?
+energie,j ai besoin d un popme?
+energie,cherche ponpe?
+energie,POPME D'EAU!
+plantation,je veux planter un hectare de ble?
+plantation,BESOIN DE SEMENCES POUR MON CHAMP?
+plantation,comment planter du mais!?
+plantation,PROJET DE CULTURE SUR 5 HECTARES?
+plantation,planter des tomates sur 5000m2!?
+plantation,ESTIMER LES BESOINS POUR PLANTATION?
+plantation,commencer un projet agricole?
+plantation,jachere et plantation!?
+plantation,besoin de graines et engrais!
+plantation,COMBIEN DE PLANTS POUR UN HA
+plantation,PLANTER UN HECTARE DE MAIS!
+plantation,SURFACE AGRICOLE ET SEMIS?
+plantation,mon projet de culture
+plantation,culture maraîchère!?
+plantation,culture de blé tendre
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER!
+plantation,estimation plantation projet!?
+plantation,BESOIN DE CONSEIL POUR PLANTER!?
+plantation,j ai 2 hectare et je veux plantee de tomate?
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES!
+plantation,projet de 3 hectares de ble!
+plantation,comment planter 10 hectares de mais!?
+plantation,JE VEUX PLANTEE 2 HECTARE?
+plantation,j ai 5 hectare je veux cultiver au maroc!?
+plantation,quelle quantité de semences pour 2 ha!
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES!
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT!
+maladie_traitement,besoin d un fongicide pour mon champ!
+maladie_traitement,MES PLANTES SONT MALADES
+maladie_traitement,pucerons sur mes cultures?
+maladie_traitement,traitement contre les insectes!
+maladie_traitement,comment soigner mes arbres
+maladie_traitement,PESTICIDE POUR BLÉ?
+maladie_traitement,taches noires sur les feuilles
+maladie_traitement,mes tomates sont attaquées par une maladie!
+maladie_traitement,insectes détruisent ma récolte?
+maladie_traitement,carence en fer traitement rapide!
+maladie_traitement,FONGICIDE BIO POUR OLIVIER?
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN
+maladie_traitement,QUEL TRAITEMENT POUR LA JAUNISSE DES FEUILLES?
+irrigation_gag,J'ai un problème d'eau dans mon champ!
+irrigation_gag,problème irrigation goutte à goutte?
+irrigation_gag,PLANTES NE POUSSENT PAS BIEN MANQUE D'EAU!?
+irrigation_gag,عندي مشكل فالماء!?
+irrigation_gag,probleme d irrigation!?
+irrigation_gag,INSTALLATION GOUTTE A GOUTTE
+irrigation_gag,TUYAU PERCÉ!?
+irrigation_gag,ECONOMIE D EAU?
+irrigation_gag,BESOIN DE TUYAUX 16MM!?
+irrigation_gag,programmer arrosage?
+irrigation_gag,KIT GOUTTE A GOUTTE!?
+irrigation_gag,GOUTTE A GOUTTE?
+irrigation_gag,TUYAU PEHD 16MM?
+irrigation_gag,ACCESSOIRES POUR GOUTTE À GOUTTE!?
+irrigation_gag,vannes pour tuyaux
+irrigation_gag,CHERCHER DES GOUTTEURS!?
+irrigation_gag,BESOIN DE TUYAUX PERCES?
+irrigation_gag,arrosage localisé!?
+irrigation_gag,SYSTEME DE MICRO ARROSAGE?
+irrigation_gag,pompe pour petit tuyau!
+irrigation_gag,KIT DE DÉRIVATION
+irrigation_gag,RÉPARTITEUR D'EAU?
+irrigation_gag,DISTRIBUTEUR GOUTTE À GOUTTE
+irrigation_gag,économiseur d'eau maroc?
+irrigation_aspersion,besoin d un asperseur!?
+irrigation_aspersion,IRRIGATION PAR ASPERSION
+irrigation_aspersion,PIVOT AGRICOLE?
+irrigation_aspersion,CANON A EAU!
+irrigation_aspersion,sprinkler!
+irrigation_aspersion,SYSTEME PIVOT!?
+irrigation_aspersion,arrosage par canon!?
+irrigation_aspersion,pompe pour asperseur!?
+irrigation_aspersion,tuyaux pour aspersion?
+irrigation_aspersion,canons d arrosage?
+irrigation_aspersion,SPRINKLEURS
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL?
+irrigation_aspersion,CHERCHE ASPERSEURS!?
+irrigation_aspersion,devis pour aspersion?
+irrigation_aspersion,systeme pluie artificielle!?
+irrigation_aspersion,ARROSEURS AUTOMATIQUES
+irrigation_aspersion,pistolet d arrosage champ
+irrigation_aspersion,PIVOT MOBILE IRRIGATION
+irrigation_aspersion,matériel aspersion céréales?
+irrigation_aspersion,ARROSAGE PAR LE HAUT?
+energie,LA POMPE NE MARCHE PLUS!
+energie,PROBLÈME ÉLECTRICITÉ
+energie,besoin de panneaux solaires?
+energie,TOUS LES GÉNÉRATEURS SONT EN PANNE
+energie,pompa makhdamach!?
+energie,PANNE COURANTE ELECTRIQUE!
+energie,moteur de puits en panne!
+energie,khassni l'energie solaire?
+energie,PANNEAU SOLAIRE NE CHARGE PAS!?
+energie,ONDULEUR EN PANNE
+energie,BATTERIE DE POMPE VIDE
+energie,TENSION ÉLECTRIQUE INSTABLE?
+energie,installation photovoltaique
+energie,photovoltaique pour pompage
+energie,PANNEAUX SOLAIRES MONOCRISTALLINS
+energie,onduleur solaire hybride!?
+energie,BATTERIE GEL 12V?
+energie,électricité solaire champ!
+energie,groupe electrogene!?
+energie,INSTALLATION DE PANNEAUX POUR POMPE!?
+energie,j ai 2 hectare et je veux implementer une pompe
+energie,BESOIN D UNE POMPE POUR MES HECTARES
+energie,JE VEUX INSTALLER UNE POMPE SUR MON CHAMP DE 5 HECTARES!
+energie,QUELLE POMPE POUR 2 HECTARES?
+energie,pompe d eau pour champ!?
+energie,IMPLEMENTER UNE POMPE AGRICOLE?
+energie,j ai besoin d une pompe?
+energie,ACHETER UNE POMPE!?
+energie,POMPE POUR ARROSER MON CHAMP?
+energie,INSTALLER POMPE EAU!?
+energie,POMPE ELECTRIQUE AGRICOLE!?
+energie,POMPE SOLAIRE POUR MON EXPLOITATION!?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA!
+energie,besoin d une motopompe!?
+energie,motopompe pour irrigation!?
+energie,pompe submersible puits?
+energie,JE VEUX UNE POMPE D EAU?
+energie,acheter motopompe maroc!?
+energie,J AI BESOIN D UN POPME
+energie,CHERCHE PONPE?
+energie,popme d'eau!?
+plantation,je veux planter un hectare de ble
+plantation,besoin de semences pour mon champ?
+plantation,comment planter du mais!?
+plantation,projet de culture sur 5 hectares!?
+plantation,planter des tomates sur 5000m2
+plantation,estimer les besoins pour plantation?
+plantation,commencer un projet agricole!
+plantation,jachere et plantation!?
+plantation,BESOIN DE GRAINES ET ENGRAIS!?
+plantation,COMBIEN DE PLANTS POUR UN HA!?
+plantation,planter un hectare de mais!
+plantation,surface agricole et semis!
+plantation,mon projet de culture!
+plantation,CULTURE MARAÎCHÈRE!?
+plantation,CULTURE DE BLÉ TENDRE!
+plantation,j ai 1 hectare et je veux planter
+plantation,estimation plantation projet!?
+plantation,BESOIN DE CONSEIL POUR PLANTER!?
+plantation,J AI 2 HECTARE ET JE VEUX PLANTEE DE TOMATE!
+plantation,JE VEUX PLANTER DES TOMATES SUR 2 HECTARES?
+plantation,projet de 3 hectares de ble!
+plantation,COMMENT PLANTER 10 HECTARES DE MAIS!?
+plantation,je veux plantee 2 hectare
+plantation,j ai 5 hectare je veux cultiver au maroc!?
+plantation,QUELLE QUANTITÉ DE SEMENCES POUR 2 HA!?
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES!?
+maladie_traitement,les feuilles de mes tomates jaunissent
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP
+maladie_traitement,MES PLANTES SONT MALADES!?
+maladie_traitement,PUCERONS SUR MES CULTURES!?
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES
+maladie_traitement,comment soigner mes arbres?
+maladie_traitement,pesticide pour blé!?
+maladie_traitement,taches noires sur les feuilles!?
+maladie_traitement,MES TOMATES SONT ATTAQUÉES PAR UNE MALADIE?
+maladie_traitement,INSECTES DÉTRUISENT MA RÉCOLTE!?
+maladie_traitement,carence en fer traitement rapide!
+maladie_traitement,FONGICIDE BIO POUR OLIVIER!
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN?
+maladie_traitement,quel traitement pour la jaunisse des feuilles?
+irrigation_gag,J'AI UN PROBLÈME D'EAU DANS MON CHAMP!
+irrigation_gag,PROBLÈME IRRIGATION GOUTTE À GOUTTE?
+irrigation_gag,plantes ne poussent pas bien manque d'eau!
+irrigation_gag,عندي مشكل فالماء?
+irrigation_gag,probleme d irrigation?
+irrigation_gag,installation goutte a goutte?
+irrigation_gag,TUYAU PERCÉ?
+irrigation_gag,ECONOMIE D EAU!
+irrigation_gag,besoin de tuyaux 16mm?
+irrigation_gag,PROGRAMMER ARROSAGE!
+irrigation_gag,KIT GOUTTE A GOUTTE!
+irrigation_gag,goutte a goutte!?
+irrigation_gag,TUYAU PEHD 16MM!?
+irrigation_gag,accessoires pour goutte à goutte
+irrigation_gag,VANNES POUR TUYAUX!
+irrigation_gag,CHERCHER DES GOUTTEURS?
+irrigation_gag,besoin de tuyaux perces!?
+irrigation_gag,arrosage localisé?
+irrigation_gag,systeme de micro arrosage?
+irrigation_gag,POMPE POUR PETIT TUYAU!?
+irrigation_gag,KIT DE DÉRIVATION?
+irrigation_gag,répartiteur d'eau?
+irrigation_gag,distributeur goutte à goutte
+irrigation_gag,ÉCONOMISEUR D'EAU MAROC!?
+irrigation_aspersion,besoin d un asperseur
+irrigation_aspersion,IRRIGATION PAR ASPERSION
+irrigation_aspersion,PIVOT AGRICOLE?
+irrigation_aspersion,canon a eau
+irrigation_aspersion,SPRINKLER
+irrigation_aspersion,systeme pivot!?
+irrigation_aspersion,arrosage par canon!?
+irrigation_aspersion,POMPE POUR ASPERSEUR!?
+irrigation_aspersion,tuyaux pour aspersion!?
+irrigation_aspersion,canons d arrosage?
+irrigation_aspersion,sprinkleurs!
+irrigation_aspersion,INSTALLATION PIVOT CENTRAL!
+irrigation_aspersion,cherche asperseurs!?
+irrigation_aspersion,DEVIS POUR ASPERSION?
+irrigation_aspersion,systeme pluie artificielle!
+irrigation_aspersion,arroseurs automatiques
+irrigation_aspersion,PISTOLET D ARROSAGE CHAMP!
+irrigation_aspersion,PIVOT MOBILE IRRIGATION
+irrigation_aspersion,MATÉRIEL ASPERSION CÉRÉALES!?
+irrigation_aspersion,arrosage par le haut!
+energie,la pompe ne marche plus?
+energie,PROBLÈME ÉLECTRICITÉ!
+energie,BESOIN DE PANNEAUX SOLAIRES!
+energie,tous les générateurs sont en panne!
+energie,POMPA MAKHDAMACH!?
+energie,PANNE COURANTE ELECTRIQUE!
+energie,MOTEUR DE PUITS EN PANNE!
+energie,khassni l'energie solaire?
+energie,PANNEAU SOLAIRE NE CHARGE PAS!
+energie,onduleur en panne!?
+energie,batterie de pompe vide!
+energie,TENSION ÉLECTRIQUE INSTABLE
+energie,INSTALLATION PHOTOVOLTAIQUE?
+energie,PHOTOVOLTAIQUE POUR POMPAGE!?
+energie,panneaux solaires monocristallins!?
+energie,ONDULEUR SOLAIRE HYBRIDE!
+energie,BATTERIE GEL 12V!
+energie,ÉLECTRICITÉ SOLAIRE CHAMP!
+energie,groupe electrogene!?
+energie,installation de panneaux pour pompe!?
+energie,J AI 2 HECTARE ET JE VEUX IMPLEMENTER UNE POMPE?
+energie,BESOIN D UNE POMPE POUR MES HECTARES!?
+energie,je veux installer une pompe sur mon champ de 5 hectares
+energie,quelle pompe pour 2 hectares
+energie,pompe d eau pour champ!?
+energie,IMPLEMENTER UNE POMPE AGRICOLE!
+energie,J AI BESOIN D UNE POMPE?
+energie,ACHETER UNE POMPE
+energie,POMPE POUR ARROSER MON CHAMP!
+energie,installer pompe eau!?
+energie,POMPE ELECTRIQUE AGRICOLE?
+energie,POMPE SOLAIRE POUR MON EXPLOITATION!?
+energie,QUELLE PUISSANCE DE POMPE POUR 1 HA!
+energie,BESOIN D UNE MOTOPOMPE!?
+energie,MOTOPOMPE POUR IRRIGATION?
+energie,POMPE SUBMERSIBLE PUITS!
+energie,JE VEUX UNE POMPE D EAU
+energie,acheter motopompe maroc!?
+energie,j ai besoin d un popme!?
+energie,cherche ponpe?
+energie,POPME D'EAU!
+plantation,JE VEUX PLANTER UN HECTARE DE BLE!
+plantation,BESOIN DE SEMENCES POUR MON CHAMP?
+plantation,COMMENT PLANTER DU MAIS?
+plantation,PROJET DE CULTURE SUR 5 HECTARES
+plantation,PLANTER DES TOMATES SUR 5000M2!?
+plantation,ESTIMER LES BESOINS POUR PLANTATION?
+plantation,COMMENCER UN PROJET AGRICOLE
+plantation,jachere et plantation?
+plantation,BESOIN DE GRAINES ET ENGRAIS!?
+plantation,COMBIEN DE PLANTS POUR UN HA!
+plantation,planter un hectare de mais?
+plantation,surface agricole et semis!?
+plantation,MON PROJET DE CULTURE!?
+plantation,CULTURE MARAÎCHÈRE!?
+plantation,CULTURE DE BLÉ TENDRE?
+plantation,J AI 1 HECTARE ET JE VEUX PLANTER!
+plantation,estimation plantation projet?
+plantation,besoin de conseil pour planter?
+plantation,j ai 2 hectare et je veux plantee de tomate!?
+plantation,je veux planter des tomates sur 2 hectares
+plantation,projet de 3 hectares de ble
+plantation,comment planter 10 hectares de mais
+plantation,JE VEUX PLANTEE 2 HECTARE?
+plantation,j ai 5 hectare je veux cultiver au maroc
+plantation,quelle quantité de semences pour 2 ha!
+maladie_traitement,J'AI UNE MALADIE SUR MES PLANTES!
+maladie_traitement,LES FEUILLES DE MES TOMATES JAUNISSENT!?
+maladie_traitement,BESOIN D UN FONGICIDE POUR MON CHAMP!
+maladie_traitement,mes plantes sont malades!
+maladie_traitement,PUCERONS SUR MES CULTURES
+maladie_traitement,TRAITEMENT CONTRE LES INSECTES?
+maladie_traitement,comment soigner mes arbres?
+maladie_traitement,pesticide pour blé!?
+maladie_traitement,TACHES NOIRES SUR LES FEUILLES!
+maladie_traitement,mes tomates sont attaquées par une maladie!?
+maladie_traitement,insectes détruisent ma récolte?
+maladie_traitement,CARENCE EN FER TRAITEMENT RAPIDE!?
+maladie_traitement,FONGICIDE BIO POUR OLIVIER
+maladie_traitement,PRODUIT PHYTOSANITAIRE BESOIN!
+maladie_traitement,quel traitement pour la jaunisse des feuilles!
